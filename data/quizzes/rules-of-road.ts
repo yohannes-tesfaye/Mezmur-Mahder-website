@@ -1,4 +1,4 @@
-import type { QuizQuestion, QuizTopic } from "./road-signs";
+import type { QuizTopic } from "./road-signs";
 
 /** TODO-VERIFY: Instructor should review all questions/answers/translations for accuracy. */
 export const rulesOfRoadTopic: QuizTopic = {
