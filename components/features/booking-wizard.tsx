@@ -17,6 +17,7 @@ import { Label } from "@/components/ui/label";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { cn } from "@/lib/utils";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
+import { useDragScroll } from "@/hooks/useDragScroll";
 import { Check } from "lucide-react";
 
 const STEPS = ["license", "vehicle", "branch", "contact", "confirm"] as const;
@@ -31,6 +32,7 @@ export function BookingWizard() {
   const { t: tr } = useDataLocale();
   const search = useSearchParams();
   const reduced = useReducedMotion();
+  const { ref: stepsRef, onPointerDown: stepsPointerDown } = useDragScroll<HTMLDivElement>();
   const [step, setStep] = useState(0);
   const [vehicleId, setVehicleId] = useState<string>("");
   const [success, setSuccess] = useState(false);
@@ -130,7 +132,11 @@ export function BookingWizard() {
         subtitle={t("subtitle")}
         className="mb-6 max-w-2xl"
       />
-      <div className="mb-6 flex gap-2 overflow-x-auto pb-1">
+      <div
+        ref={stepsRef}
+        onPointerDown={stepsPointerDown}
+        className="mb-6 flex cursor-grab gap-2 overflow-x-auto pb-1 select-none active:cursor-grabbing"
+      >
         {STEPS.map((s, i) => (
           <div
             key={s}

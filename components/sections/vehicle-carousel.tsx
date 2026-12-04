@@ -1,6 +1,5 @@
 "use client";
 
-import { useRef } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { vehicles } from "@/data/vehicles";
@@ -8,13 +7,13 @@ import { useDataLocale } from "@/lib/use-data-locale";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { ImageFrame } from "@/components/ui/image-frame";
 import { Button } from "@/components/ui/button";
-import { motion } from "framer-motion";
+import { useDragScroll } from "@/hooks/useDragScroll";
 
 export function VehicleCarousel() {
   const t = useTranslations("vehicleCarousel");
   const tv = useTranslations("vehiclesPage");
   const { t: tr, locale } = useDataLocale();
-  const scroller = useRef<HTMLDivElement>(null);
+  const { ref: scrollerRef, onPointerDown } = useDragScroll<HTMLDivElement>();
 
   return (
     <section className="overflow-hidden bg-ink py-[var(--section-pad)] text-white">
@@ -35,11 +34,10 @@ export function VehicleCarousel() {
           {t("viewAll")}
         </Button>
       </div>
-      <motion.div
-        ref={scroller}
-        className="no-scrollbar flex cursor-grab gap-3 overflow-x-auto px-4 pb-1 active:cursor-grabbing md:gap-4 md:px-[max(1rem,calc((100vw-87.5rem)/2+2rem))]"
-        drag="x"
-        dragConstraints={scroller}
+      <div
+        ref={scrollerRef}
+        onPointerDown={onPointerDown}
+        className="no-scrollbar flex cursor-grab gap-3 overflow-x-auto px-4 pb-1 select-none active:cursor-grabbing md:gap-4 md:px-[max(1rem,calc((100vw-87.5rem)/2+2rem))] snap-x snap-mandatory"
       >
         {vehicles.map((v) => (
           <Link
@@ -63,7 +61,7 @@ export function VehicleCarousel() {
             </div>
           </Link>
         ))}
-      </motion.div>
+      </div>
       <span className="sr-only">{locale}</span>
     </section>
   );
