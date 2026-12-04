@@ -2,10 +2,9 @@
 
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { courses } from "@/data/licenses";
+import { licenseCategories } from "@/data/licenses";
 import { useDataLocale } from "@/lib/use-data-locale";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { ImageFrame } from "@/components/ui/image-frame";
 import { Reveal, RevealGroup } from "@/components/ui/reveal";
 import { fadeUp } from "@/lib/motion";
 import { Button } from "@/components/ui/button";
@@ -14,6 +13,8 @@ export function LicensePreview() {
   const t = useTranslations("licensePreview");
   const tc = useTranslations("common");
   const { t: tr } = useDataLocale();
+
+  const featured = licenseCategories.slice(0, 4);
 
   return (
     <section className="section-pad">
@@ -30,30 +31,22 @@ export function LicensePreview() {
           </Button>
         </div>
         <RevealGroup className="section-gap grid sm:grid-cols-2 lg:grid-cols-4">
-          {courses.map((lic) => (
+          {featured.map((lic) => (
             <Reveal
               key={lic.id}
               variants={fadeUp}
-              className="overflow-hidden rounded-2xl border border-border/70 bg-card"
+              className="overflow-hidden rounded-2xl border border-border/70 bg-card p-4"
             >
-              <ImageFrame
-                src={lic.image}
-                alt={tr(lic.imageAlt)}
-                className="aspect-[16/10]"
-                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-              />
-              <div className="p-4">
-                <h3 className="font-display text-lg">{tr(lic.name)}</h3>
-                <p className="mt-1.5 line-clamp-2 text-sm text-muted-foreground">
-                  {tr(lic.forWhom)}
-                </p>
-                <Link
-                  href={`/booking?course=${lic.id}`}
-                  className="mt-3 inline-block text-sm font-medium text-brand hover:underline"
-                >
-                  {t("book")}
-                </Link>
-              </div>
+              <h3 className="font-display text-lg">{tr(lic.name)}</h3>
+              <p className="mt-1.5 line-clamp-3 text-sm text-muted-foreground">
+                {tr(lic.vehicleDescription)}
+              </p>
+              <Link
+                href={`/booking?license=${lic.id}`}
+                className="mt-3 inline-block text-sm font-medium text-brand hover:underline"
+              >
+                {t("book")}
+              </Link>
             </Reveal>
           ))}
         </RevealGroup>

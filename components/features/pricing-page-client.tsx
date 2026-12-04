@@ -1,27 +1,23 @@
 "use client";
 
-import { useMemo, useState } from "react";
-import { LayoutGroup, motion } from "framer-motion";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { pricingPackages, type PricingCategory } from "@/data/pricing";
+import { licenseCategories } from "@/data/licenses";
+import { getNewLicensePrice, getUpgradesFrom } from "@/data/pricing";
 import { useDataLocale } from "@/lib/use-data-locale";
 import { formatPrice } from "@/lib/formatters";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Button } from "@/components/ui/button";
-import { Check } from "lucide-react";
-import { cn } from "@/lib/utils";
-
-const CATS: PricingCategory[] = ["car-manual", "car-auto", "bike", "scooter"];
+import { useState } from "react";
 
 export function PricingPageClient() {
   const t = useTranslations("pricingPage");
   const tc = useTranslations("common");
   const locale = useLocale();
-  const { t: tr, tl } = useDataLocale();
-  const [cat, setCat] = useState<PricingCategory>("car-manual");
+  const { t: tr } = useDataLocale();
+  const [upgradeFrom, setUpgradeFrom] = useState<string>("automobile");
 
-  const pkgs = useMemo(() => pricingPackages.filter((p) => p.category === cat), [cat]);
+  const upgrades = getUpgradesFrom(upgradeFrom as never);
 
   return (
     <main className="section-pad">
@@ -32,88 +28,81 @@ export function PricingPageClient() {
           subtitle={t("subtitle")}
           className="mb-6 max-w-2xl"
         />
-        <LayoutGroup>
-          <div className="flex flex-wrap gap-2" role="tablist" aria-label={t("filterLabel")}>
-            {CATS.map((c) => {
-              const active = cat === c;
-              return (
-                <button
-                  key={c}
-                  type="button"
-                  role="tab"
-                  aria-selected={active}
-                  onClick={() => setCat(c)}
-                  className={cn(
-                    "touch-target relative rounded-pill px-4 py-2 text-sm",
-                    active ? "text-brand-foreground" : "bg-muted text-muted-foreground"
-                  )}
-                >
-                  {active ? (
-                    <motion.span
-                      layoutId="pricing-cat"
-                      className="absolute inset-0 rounded-pill bg-brand"
-                      transition={{ type: "spring", stiffness: 380, damping: 32 }}
-                    />
-                  ) : null}
-                  <span className="relative z-10">{t(`categories.${c}`)}</span>
-                </button>
-              );
-            })}
-          </div>
-        </LayoutGroup>
-        <div className="mt-6 grid gap-4 md:grid-cols-2">
-          {pkgs.map((pkg) => (
-            <motion.article
-              key={pkg.id}
-              layout
-              className="rounded-2xl border border-border/70 bg-card p-5 md:p-6"
-            >
-              <h2 className="font-display text-xl">{tr(pkg.name)}</h2>
-              <p className="mt-2 font-display text-3xl font-semibold">
-                {pkg.price === null ? (
-                  <span className="text-base font-medium text-muted-foreground">
-                    {tc("priceOnRequest")}
-                  </span>
-                ) : (
-                  formatPrice(pkg.price, locale)
-                )}
-              </p>
-              {pkg.duration ? (
-                <p className="text-sm text-muted-foreground">{tr(pkg.duration)}</p>
-              ) : null}
-              {pkg.todoPrice || pkg.todoDuration ? (
-                <p className="mt-2 rounded-lg bg-muted/60 p-2 text-xs text-muted-foreground">
-                  {t("priceTodo")}
+
+        <h2 className="font-display text-fluid-h3 mb-4">{t("newLicensesTitle", { default: "New license courses" })}</h2>
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {licenseCategories.map((cat) => {
+            const price = getNewLicensePrice(cat.id);
+            return (
+              <article key={cat.id} className="rounded-2xl border border-border/70 bg-card p-5">
+                <h3 className="font-display text-xl">{tr(cat.name)}</h3>
+                <p className="mt-2 text-sm text-muted-foreground">{tr(cat.vehicleDescription)}</p>
+                <p className="mt-3 font-display text-lg font-semibold">
+                  {price
+                    ? `${formatPrice(price.minBirr, locale)} – ${formatPrice(price.maxBirr, locale)}`
+                    : tc("priceOnRequest")}
                 </p>
-              ) : null}
-              <ul className="mt-4 space-y-2">
-                {tl(pkg.features).map((f) => (
-                  <li key={f} className="flex gap-2 text-sm text-muted-foreground">
-                    <Check className="mt-0.5 size-4 shrink-0 text-brand" />
-                    {f}
-                  </li>
-                ))}
-              </ul>
-              <div className="mt-5 flex flex-col gap-2">
-                <Button
-                  className="h-11 bg-brand text-brand-foreground hover:bg-brand/90"
-                  nativeButton={false}
-                  render={<Link href={`/booking?course=${pkg.id}`} />}
-                >
-                  {t("book")}
-                </Button>
-                <Button
-                  variant="outline"
-                  className="h-11"
-                  nativeButton={false}
-                  render={<Link href="/contact" />}
-                >
-                  {t("contact")}
-                </Button>
-              </div>
-            </motion.article>
-          ))}
+                <div className="mt-4 flex flex-wrap gap-2">
+                  <Button
+                    className="h-10 bg-brand text-brand-foreground hover:bg-brand/90"
+                    nativeButton={false}
+                    render={<Link href={`/booking?license=${cat.id}`} />}
+                  >
+                    {t("book")}
+                  </Button>
+                  <Button variant="outline" className="h-10" nativeButton={false} render={<Link href="/contact" />}>
+                    {t("contact")}
+                  </Button>
+                </div>
+              </article>
+            );
+          })}
         </div>
+
+        <section className="mt-12">
+          <h2 className="font-display text-fluid-h3 mb-2">{t("upgradeTitle", { default: "Upgrade your license" })}</h2>
+          <p className="mb-4 text-sm text-muted-foreground">{t("upgradeSubtitle", { default: "Pick the license you already hold to see upgrade options (5,000–10,000 ETB)." })}</p>
+          <label className="mb-4 block text-sm font-medium">
+            {t("upgradeFromLabel", { default: "I already have" })}
+            <select
+              className="mt-1 block w-full max-w-xs rounded-lg border border-input bg-background px-3 py-2 text-sm"
+              value={upgradeFrom}
+              onChange={(e) => setUpgradeFrom(e.target.value)}
+            >
+              {licenseCategories.map((c) => (
+                <option key={c.id} value={c.id}>{tr(c.name)}</option>
+              ))}
+            </select>
+          </label>
+          {upgrades.length === 0 ? (
+            <p className="text-sm text-muted-foreground">{t("noUpgrades", { default: "No upgrades listed for this category yet." })}</p>
+          ) : (
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {upgrades.map((u) => {
+                const toCat = licenseCategories.find((c) => c.id === u.to);
+                if (!toCat) return null;
+                return (
+                  <article key={u.id} className="rounded-2xl border border-border/70 bg-card p-5">
+                    <p className="text-xs tracking-[0.14em] text-brand uppercase">{t("upgradeTo", { default: "Upgrade to" })}</p>
+                    <h3 className="mt-1 font-display text-xl">{tr(toCat.name)}</h3>
+                    <p className="mt-2 font-display text-lg font-semibold">
+                      {formatPrice(u.minBirr, locale)} – {formatPrice(u.maxBirr, locale)}
+                    </p>
+                    <div className="mt-4 flex flex-wrap gap-2">
+                      <Button
+                        className="h-10 bg-brand text-brand-foreground hover:bg-brand/90"
+                        nativeButton={false}
+                        render={<Link href={`/booking?license=${u.to}&type=upgrade&from=${u.from}`} />}
+                      >
+                        {t("book")}
+                      </Button>
+                    </div>
+                  </article>
+                );
+              })}
+            </div>
+          )}
+        </section>
       </div>
     </main>
   );
