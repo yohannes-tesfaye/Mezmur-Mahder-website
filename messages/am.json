@@ -1,0 +1,419 @@
+{
+  "_review": "TODO-REVIEW: This Amharic file was machine-written and needs a native speaker review before launch.",
+  "common": {
+    "schoolName": "ኤም ኤም የአሽከርካሪዎች ማሰልጠኛ",
+    "tagline": "አብረን ማሽከርከር እንማር",
+    "phone": "0221100729",
+    "email": "mmplc2757@gmail.com",
+    "address": "አዳማ፣ ኢትዮጵያ",
+    "bookNow": "አሁን ይመዝገቡ",
+    "enrollNow": "ይመዝገቡ",
+    "contactUs": "ያግኙን",
+    "call": "ይደውሉ",
+    "learnMore": "ተጨማሪ ይወቁ",
+    "checkCourses": "ኮርሶችን ይመልከቱ",
+    "viewAll": "ሁሉንም ይመልከቱ",
+    "viewDetails": "ዝርዝሩን ይመልከቱ",
+    "submit": "ላክ",
+    "sending": "በመላክ ላይ...",
+    "thankYou": "አመሰግናለሁ!",
+    "readOnline": "በመስመር ላይ ያንብቡ",
+    "download": "PDF ያውርዱ",
+    "close": "ዝጋ",
+    "previous": "ቀዳሚ",
+    "next": "ቀጣይ",
+    "loading": "በመጫን ላይ...",
+    "required": "ያስፈልጋል",
+    "language": "ቋንቋ",
+    "back": "ተመለስ",
+    "continue": "ቀጥል",
+    "confirm": "አረጋግጥ",
+    "retry": "እንደገና ሞክር",
+    "mostPopular": "በጣም ተወዳጅ",
+    "getDirections": "አቅጣጫ ያግኙ",
+    "all": "ሁሉም",
+    "yearsExp": "{years}+ ዓመታት",
+    "priceOnRequest": "ዋጋ ለማወቅ ያግኙን",
+    "duration": "ቆይታ",
+    "price": "ዋጋ",
+    "todo": "TODO",
+    "formError": "የተሳሳተ ነገር ተከስቷል። እባክዎ እንደገና ይሞክሩ።",
+    "menu": "ምናሌ",
+    "skipToContent": "ወደ ዋና ይዘት ዝለል",
+    "primaryNav": "ዋና",
+    "openInMaps": "በካርታ ክፈት",
+    "watchVideo": "በYouTube ይመልከቱ"
+  },
+  "nav": {
+    "home": "መነሻ",
+    "about": "ስለ እኛ",
+    "courses": "ኮርሶች",
+    "vehicles": "ተሽከርካሪዎች",
+    "licenses": "ፈቃዶች",
+    "pricing": "ዋጋ",
+    "gallery": "ጋለሪ",
+    "classroom": "ክፍል",
+    "readOnline": "በመስመር ላይ ያንብቡ",
+    "quiz": "ፈተና",
+    "students": "ተማሪዎች",
+    "reviews": "አስተያየቶች",
+    "contact": "ያግኙን",
+    "booking": "ይመዝገቡ",
+    "enrollNow": "ይመዝገቡ",
+    "blogs": "ብሎጎች",
+    "privacy": "የግላዊነት መመሪያ",
+    "terms": "አገልግሎት ውል",
+    "refund": "የተመላሽ ገንዘብ መመሪያ",
+    "menu": "ምናሌ",
+    "categories": "ምድቦች",
+    "branches": "ቅርንጫፎች"
+  },
+  "hero": {
+    "eyebrow": "ለሙያ ይዘጋጁ",
+    "title": "አብረን ማሽከርከር እንማር",
+    "titleAccent": "አብረን",
+    "subtitle": "ዘመናዊ የድረ-ገጽ ቴክኖሎጂን በመጠቀም የኢትዮጵያ የአሽከርካሪ ትምህርት ቤቶችን የወደፊት ገጽታ ለመቀየር መንገድ እንጠርጣለን።",
+    "checkCourses": "ኮርሶችን ይመልከቱ",
+    "learnMore": "ተጨማሪ ይወቁ",
+    "scroll": "ወደታች",
+    "imageAlt": "አሰልጣኝ በስልጠና መኪና ውስጥ ተማሪውን ሲመራ"
+  },
+  "marquee": {
+    "carManual": "መኪና (ማንዋል)",
+    "carAuto": "መኪና (አውቶማቲክ)",
+    "bike": "ሞተር ብስክሌት",
+    "scooter": "ስኩተር",
+    "trust1": "6,570 ተመራቂዎች",
+    "trust2": "56 አሰልጣኞች",
+    "trust3": "11 ዓመታት በኢንዱስትሪው",
+    "trust4": "550 የአሁን ተማሪዎች"
+  },
+  "stats": {
+    "graduates": "ተመራቂዎች",
+    "instructors": "አሰልጣኞች",
+    "years": "ዓመታት በኢንዱስትሪው",
+    "currentStudents": "የአሁን ተማሪዎች",
+    "title": "በውጤት ላይ የተመሠረተ ትምህርት ቤት"
+  },
+  "offer": {
+    "eyebrow": "ምን እንሰጣለን",
+    "title": "ምን እንሰጣችኋለን",
+    "subtitle": "የሚፈልጉት ነገር ሁሉ አንድ ጠቅታ ብቻ ያርቀዎታል።",
+    "items": {
+      "anytime": { "title": "በማንኛውም ጊዜ፣ በማንኛውም ቦታ", "description": "የኮርስ ቁሳቁሶችን ከስልክዎ ወይም ከኮምፒውተርዎ ይድረሱ።" },
+      "instructors": { "title": "ልምድ ያላቸው አሰልጣኞች", "description": "10+ ዓመት ልምድ ያላቸው አሰልጣኞች እያንዳንዱን ትምህርት ይመራሉ።" },
+      "license": { "title": "ፈጣን ፈቃድ", "description": "በቴክኖሎጂ ድጋፍ እና ልምድ ባላቸው አሰልጣኞች ፈቃድዎን በፍጥነት ያገኛሉ።" },
+      "support": { "title": "ያልተገደበ የመኪና ድጋፍ", "description": "ለእያንዳንዱ ተማሪ ቀጣይነት ያለው የተሽከርካሪ እና የትምህርት ድጋፍ።" },
+      "video": { "title": "የቪዲዮ ትምህርቶች", "description": "አሮጌ አሰልቺ መጽሐፍት ሰልችተውዎታል? በሀብቶች ገጽ ላይ ካሉ የቪዲዮ ትምህርቶች ይማሩ።" }
+    }
+  },
+  "vehicleCarousel": {
+    "eyebrow": "ተሽከርካሪዎች",
+    "title": "ለመንገድ ዝግጁ በሆኑ ተሽከርካሪዎች ይለማመዱ",
+    "subtitle": "ተሽከርካሪዎቹን ያስሱ እና የሚፈልጉትን መኪና ወይም ሞተር ይያዙ።",
+    "viewAll": "ሁሉም ተሽከርካሪዎች"
+  },
+  "licensePreview": {
+    "eyebrow": "ኮርሶች",
+    "title": "ለሚቀጥለው ምዕራፍዎ የሚስማማውን ኮርስ ይምረጡ",
+    "subtitle": "መኪና (ማንዋል)፣ መኪና (አውቶማቲክ)፣ ሞተር ብስክሌት እና ስኩተር — በአንድ ጠቅታ።",
+    "book": "ይህን ኮርስ ይያዙ"
+  },
+  "team": {
+    "eyebrow": "አሰልጣኞች",
+    "title": "በእያንዳንዱ ስኬት ጀርባ ያሉትን ባለሙያዎች ያውቁ",
+    "subtitle": "ለመኪና፣ ሞተር እና ቲዎሪ መሪ አሰልጣኞች እና ባለሙያዎች።",
+    "empty": "የአሰልጣኞች መግለጫ ትምህርት ቤቱ ስሞችን እና ፎቶዎችን ሲያቀርብ ይታከላል።"
+  },
+  "pricingPreview": {
+    "eyebrow": "ዋጋ",
+    "title": "በኢትዮጵያ ብር ግልጽ ዋጋ",
+    "subtitle": "መኪና (ማንዋል) ከዚህ በታች ተጠቅሷል። ስለ ሌሎች ምድቦች ይጠይቁን።"
+  },
+  "galleryTeaser": {
+    "eyebrow": "ጋለሪ",
+    "title": "የትምህርት ቤቱ ሕይወት ቅምሻ",
+    "subtitle": "ተሽከርካሪዎች፣ ክፍሎች፣ ፈተናዎች እና የኤም ኤም ማሰልጠኛ ሕይወት።"
+  },
+  "reviewsCarousel": {
+    "eyebrow": "አስተያየቶች",
+    "title": "ከተሳካላቸው አሽከርካሪዎች ታሪኮች",
+    "subtitle": "ከቅርብ ተመራቂዎች ቅን አስተያየት።"
+  },
+  "ctaBand": {
+    "title": "ተጨማሪ ለማወቅ ያግኙን።",
+    "subtitle": "በደቂቃዎች ውስጥ ይመዝገቡ ወይም ለማንኛውም ጥያቄ ይደውሉልን።",
+    "book": "ይመዝገቡ",
+    "contact": "ያግኙን"
+  },
+  "midCta": {
+    "title": "ለሙያ ለመዘጋጀት ዝግጁ ነዎት?",
+    "subtitle": "የመጀመሪያ ትምህርትዎን ይያዙ እና በበራስ መተማመን ማሽከርከር ይጀምሩ።",
+    "button": "አሁን ይመዝገቡ"
+  },
+  "faq": {
+    "eyebrow": "ተደጋጋሚ ጥያቄዎች",
+    "title": "ጥያቄዎች እና መልሶች",
+    "subtitle": "ተማሪዎች በብዛት የሚጠይቁን ሦስት ነገሮች።",
+    "items": {
+      "location": { "question": "የት ነው የሚገኙት?", "answer": "ሱሚት፣ ገርጂ እና አያት።" },
+      "different": { "question": "ምን ያለያይዎታል?", "answer": "ዘመናዊ ቴክኖሎጂን በመጠቀም ተማሪዎቻችን ፈቃዳቸውን እንዲያገኙ እንረዳለን።" },
+      "support": { "question": "ስለ ቴክኖሎጂ ድጋፍስ?", "answer": "ባለሙያዎቻችን በትምህርትዎ እና በሌሎች ጉዳዮች 24/7 ይረዳሉ።" }
+    }
+  },
+  "youtube": {
+    "eyebrow": "ይመልከቱ",
+    "title": "የYouTube ቻናላችንን ይመልከቱ",
+    "subtitle": "ትምህርት ቤቱን፣ መኪኖቹን እና ትምህርቶቹን በተግባር ይመልከቱ።",
+    "videoTitle": "ኤም ኤም የአሽከርካሪዎች ማሰልጠኛ በYouTube",
+    "watch": "በYouTube ይመልከቱ"
+  },
+  "certified": {
+    "title": "የተረጋገጠ በ",
+    "todo": "TODO: ሦስቱን እውነተኛ የምስክር ወረቀት አርማዎች ያክሉ።",
+    "logoAlt": "የምስክር ወረቀት አርማ ቦታ {index}"
+  },
+  "vehiclesPage": {
+    "eyebrow": "ተሽከርካሪዎች",
+    "title": "ለመማር የተሰሩ ተሽከርካሪዎች",
+    "subtitle": "በማስተላለፊያ ይለዩ፣ ተሽከርካሪ ይክፈቱ፣ ከዚያ ይያዙ።",
+    "filters": { "all": "ሁሉም", "manual": "ማንዋል", "automatic": "አውቶማቲክ", "motorbike": "ሞተር ብስክሌት", "other": "ሌላ" },
+    "filterLabel": "የተሽከርካሪ ማጣሪያዎች",
+    "engine": "ሞተር",
+    "seats": "መቀመጫዎች",
+    "license": "ኮርስ",
+    "suits": "ለማን ይስማማል",
+    "bookVehicle": "ይህን ተሽከርካሪ ይያዙ",
+    "transmission": "ማስተላለፊያ",
+    "empty": "በዚህ ማጣሪያ ተሽከርካሪ አልተገኘም።"
+  },
+  "licensesPage": {
+    "eyebrow": "ኮርሶች",
+    "title": "የምናስተምራቸው ኮርሶች",
+    "subtitle": "መኪና (ማንዋል)፣ መኪና (አውቶማቲክ)፣ ሞተር ብስክሌት እና ስኩተር። ዋጋ እና ቆይታ ለማየት ኮርስ ይክፈቱ።",
+    "forWhom": "ለማን ነው",
+    "minAge": "አነስተኛ ዕድሜ",
+    "vehicles": "የሚሸፈኑ ተሽከርካሪዎች",
+    "requirements": "መስፈርቶች",
+    "duration": "ቆይታ",
+    "price": "ዋጋ",
+    "years": "{age}+",
+    "book": "አሁን ይመዝገቡ",
+    "detailsTodo": "መስፈርቶች እስካሁን አልተሰጡም። ለሰነድ ማረጋገጫ ዝርዝር ያግኙን።",
+    "contactForDetails": "ለዝርዝር መረጃ ያግኙን።"
+  },
+  "pricingPage": {
+    "eyebrow": "ዋጋ",
+    "title": "ግልጽ ዋጋዎች",
+    "subtitle": "መኪና (ማንዋል) ለ5 ቀናት 18,000 ብር ነው። ሌሎች ምድቦች፡ ዋጋ ለማወቅ ያግኙን።",
+    "categories": { "car-manual": "መኪና (ማንዋል)", "car-auto": "መኪና (አውቶማቲክ)", "bike": "ሞተር ብስክሌት", "scooter": "ስኩተር" },
+    "book": "አሁን ይመዝገቡ",
+    "contact": "ያግኙን",
+    "perPackage": "በኮርስ",
+    "priceTodo": "ለአሁኑ ዋጋ እና መርሃ ግብር ያግኙን።",
+    "filterLabel": "የዋጋ ምድቦች"
+  },
+  "studentsPage": {
+    "eyebrow": "ተማሪዎች",
+    "title": "በመንገድ ላይ ያሉ ተመራቂዎች",
+    "subtitle": "በእኛ የተማሩ ተማሪዎች የስኬት ታሪኮች።",
+    "featured": "ተመራቂ",
+    "licenseObtained": "የተገኘ ፈቃድ",
+    "empty": "የተማሪ መግለጫ እና ፎቶ አልተሰጡም። እውነተኛ እና ፈቃድ የተሰጠው መረጃ ሲጨመር ይመለሳል።"
+  },
+  "galleryPage": {
+    "eyebrow": "ጋለሪ",
+    "title": "ከትምህርት ቤቱ ቅጽበቶች",
+    "subtitle": "በምድብ ይለዩ። ሙሉ ምስል ለማየት ማንኛውንም ምስል ይንኩ።",
+    "filters": { "all": "ሁሉም", "students": "ተማሪዎች", "vehicles": "ተሽከርካሪዎች", "classroom": "ክፍሎች", "exams": "ፈተናዎች" },
+    "empty": "በዚህ ምድብ እስካሁን ፎቶ የለም።",
+    "studentsEmpty": "የተማሪ ፎቶዎች እስካሁን አልተሰጡም። ተሽከርካሪዎች፣ ክፍሎች እና ፈተናዎች ይመልከቱ።"
+  },
+  "classroomPage": {
+    "eyebrow": "ክፍል",
+    "title": "የሚቀጥል ቲዎሪ",
+    "subtitle": "መርሃ ግብሮች፣ አሰልጣኞች እና ፈተና ከመውሰድዎ በፊት የሚጠብቁት።",
+    "scheduleTitle": "ሳምንታዊ መርሃ ግብር",
+    "schedule": {
+      "mon": "ሰኞ–ረቡዕ · የመንገድ ምልክቶች እና ህጎች · 9:00–11:00",
+      "thu": "ሐሙስ · የአደጋ ግንዛቤ · 14:00–16:00",
+      "sat": "ቅዳሜ · የፈተና ማስመሰል · 10:00–12:00"
+    },
+    "taughtTitle": "የምናስተምራቸው",
+    "taught": {
+      "signs": "የመንገድ ምልክቶች እና ምልክቶች",
+      "priority": "የመብት መንገድ እና መጋጠሚያዎች",
+      "safety": "የመከላከያ ማሽከርከር ልምዶች",
+      "docs": "ሰነዶች እና የፈተና ሂደት"
+    },
+    "examsTitle": "የፈተና መረጃ",
+    "examsBody": "ለቲዎሪ እና ተግባራዊ ፈተናዎች በሙከራ ክፍለ ጊዜዎች፣ በሰነድ ዝርዝሮች እና በተረጋጋ ስልጠና እናዘጋጅዎታለን።",
+    "testDayTitle": "የፈተና ቀን ተስፋዎች",
+    "testDayBody": "ቀድመው ይድረሱ፣ መታወቂያ እና የህክምና ወረቀት ይዘው ይምጡ፣ ተነፍሱ፣ እና እንደተለማመዱት ይንዱ — በተረጋጋ እና በጥንቃቄ።",
+    "instructorsTitle": "አሰልጣኞች",
+    "instructorsEmpty": "ስሞች እና ፎቶዎች ሲሰጡ የአሰልጣኞች መግለጫ እዚህ ይታያል።"
+  },
+  "libraryPage": {
+    "eyebrow": "ቤተ መጻሕፍት",
+    "title": "በመስመር ላይ ያንብቡ",
+    "subtitle": "የመንገድ ህግ፣ የመንገድ ምልክቶች እና የቲዎሪ መግቢያዎች። በአንባቢው ይክፈቱ ወይም PDF ያውርዱ።",
+    "openReader": "አንባቢ ክፈት",
+    "fullscreen": "ሙሉ ስክሪን",
+    "zoomIn": "አጉላ",
+    "zoomOut": "አሳንስ",
+    "page": "ገጽ {current} ከ {total}",
+    "fallback": "በአሳሽ አንባቢ ክፈት",
+    "loadingReader": "አንባቢ በመጫን ላይ…",
+    "loadingPdf": "PDF በመጫን ላይ…",
+    "previousPage": "ቀዳሚ ገጽ",
+    "nextPage": "ቀጣይ ገጽ"
+  },
+  "quizPage": {
+    "eyebrow": "ፈተና",
+    "title": "ራስዎን ይፈትኑ",
+    "subtitle": "ርዕስ ይምረጡ። በአንድ ጊዜ አንድ ጥያቄ ይመልሱ። ውጤቶች በዚህ አሳሽ ውስጥ ይቆያሉ።",
+    "start": "ፈተና ጀምር",
+    "questionOf": "ጥያቄ {current} ከ {total}",
+    "submitAnswer": "መልስ አረጋግጥ",
+    "nextQuestion": "ቀጣይ ጥያቄ",
+    "seeResults": "ውጤቶችን ተመልከት",
+    "score": "ውጤትዎ",
+    "grade": "ደረጃ",
+    "correct": "ትክክል",
+    "incorrect": "ስህተት",
+    "breakdown": "የመልሶች ትንተና",
+    "lastSaved": "የመጨረሻ ውጤት በአካባቢው ተቀምጧል",
+    "pickTopic": "ርዕስ ይምረጡ"
+  },
+  "reviewsPage": {
+    "eyebrow": "አስተያየቶች",
+    "title": "ተማሪዎች ምን ይላሉ",
+    "subtitle": "በዚህ የተማሩ ሰዎች ደረጃ እና አስተያየት።",
+    "empty": "አስተያየቶች በመነሻ መረጃው አልተሰጡም። እውነተኛ አስተያየቶች ሲጨመሩ ይታያል።"
+  },
+  "contactPage": {
+    "eyebrow": "አግኙን",
+    "title": "ስለ ፈቃድዎ እንነጋገር",
+    "subtitle": "አጭር መልእክት ይላኩ ወይም በካርታ ላይ ያግኙን።",
+    "formTitle": "መልእክት ይላኩ",
+    "name": "ስም",
+    "phone": "ስልክ",
+    "message": "መልእክት",
+    "send": "መልእክት ላክ",
+    "success": "መልእክት ተልኳል — በቅርቡ እንመልሳለን።",
+    "details": "የመገኛ መረጃ",
+    "address": "አድራሻ",
+    "social": "ማህበራዊ",
+    "map": "ያግኙን",
+    "callNow": "አሁን ይደውሉ",
+    "emailNow": "ኢሜይል ይላኩ",
+    "errors": {
+      "name": "እባክዎ ስምዎን ያስገቡ።",
+      "phone": "እባክዎ ትክክለኛ የስልክ ቁጥር ያስገቡ።",
+      "message": "እባክዎ አጭር መልእክት ይጻፉ።",
+      "server": "መልእክትዎን መላክ አልቻልንም። እባክዎ እንደገና ይሞክሩ።"
+    },
+    "subject": "የድረ-ገጽ ግንኙነት"
+  },
+  "booking": {
+    "eyebrow": "ቦታ ማስያዝ",
+    "title": "ኮርስዎን ይያዙ",
+    "subtitle": "ኮርስ፣ የተሽከርካሪ ምርጫ፣ ቅርንጫፍ እና ስልክ ይከተሉ። ስንደውል መርሃ ግብርዎን እናረጋግጣለን።",
+    "steps": { "license": "ኮርስ", "vehicle": "ተሽከርካሪ", "branch": "ቅርንጫፍ", "contact": "ግንኙነት", "confirm": "አረጋግጥ" },
+    "phoneLabel": "የስልክ ቁጥር",
+    "phonePlaceholder": "09XX XXX XXX",
+    "courseLabel": "ኮርስ",
+    "coursePlaceholder": "ኮርስ ይምረጡ",
+    "branchLabel": "ተመራጭ ቅርንጫፍ",
+    "branchOptional": "አማራጭ — በቅርብ ያለውን ቅርንጫፍ ይምረጡ",
+    "vehicleLabel": "ተሽከርካሪ ወይም ማስተላለፊያ",
+    "vehicleHint": "መኪና ወይም ሞተር እንድናገኝ ይረዳል። የኮርስ ምርጫዎ ማስያዙን ይመራል።",
+    "submit": "ቦታ አረጋግጥ",
+    "success": "አመሰግናለሁ! ቦታ ማስያዝዎን ተቀብለናል እና በቅርቡ እንደውልልዎታለን።",
+    "scheduleNote": "ትክክለኛ የትምህርት ጊዜዎች በስልክ ይረጋገጣሉ — እዚህ ምንም አይከፈልም።",
+    "errors": {
+      "phoneRequired": "የስልክ ቁጥር ያስፈልጋል።",
+      "phoneInvalid": "እባክዎ ትክክለኛ የስልክ ቁጥር ያስገቡ።",
+      "courseRequired": "እባክዎ ኮርስ ይምረጡ።",
+      "server": "ቦታ ማስያዝዎን ማስቀመጥ አልቻልንም። እባክዎ እንደገና ይሞክሩ።"
+    }
+  },
+  "footer": {
+    "description": "ኤም ኤም የአሽከርካሪዎች ማሰልጠኛ በአዳማ እና በአካባቢው ያሉ ተማሪዎች በበራስ መተማመን ፈቃዳቸውን እንዲያገኙ ይረዳል።",
+    "quickLinks": "ፈጣን አገናኞች",
+    "courses": "ኮርሶች",
+    "contact": "አግኙን",
+    "address": "አድራሻ",
+    "certifiedBy": "የተረጋገጠ በ",
+    "social": "ማህበራዊ",
+    "languages": "ቋንቋዎች",
+    "backToTop": "ወደ ላይ ተመለስ",
+    "youtube": "YouTube",
+    "copyright": "© {year} {name}። መብቱ በህግ የተጠበቀ ነው።",
+    "courseManual": "መኪና (ማንዋል)",
+    "courseAuto": "መኪና (አውቶማቲክ)",
+    "courseBike": "ሞተር ብስክሌት",
+    "courseScooter": "ስኩተር"
+  },
+  "branches": {
+    "title": "በቅርብ ያለ ቅርንጫፍ",
+    "subtitle": "በቅርብዎ ያለ ቅርንጫፍ ያግኙ።",
+    "address": "አድራሻ",
+    "phone": "ስልክ",
+    "mapPlaceholder": "የካርታ ቦታ",
+    "noBranches": "በዚህ አካባቢ ቅርንጫፍ አልተገኘም።",
+    "summit": "ሱሚት",
+    "gerji": "ገርጂ",
+    "ayat": "አያት"
+  },
+  "states": {
+    "notFoundTitle": "ገጽ አልተገኘም",
+    "notFoundBody": "የሚፈልጉት ገጽ የለም ወይም ተዛውሯል።",
+    "errorTitle": "የተሳሳተ ነገር ተከስቷል",
+    "errorBody": "ያልተጠበቀ ስህተት ተከስቷል። እባክዎ እንደገና ይሞክሩ።",
+    "loading": "በመጫን ላይ…",
+    "emptyTitle": "በቅርቡ ይመጣል",
+    "emptyBody": "ይህ ይዘት እስካሁን አይገኝም።"
+  },
+  "aboutPage": {
+    "eyebrow": "ስለ እኛ",
+    "title": "ኤም ኤም የአሽከርካሪዎች ማሰልጠኛ",
+    "body": "ዘመናዊ የድረ-ገጽ ቴክኖሎጂን በመጠቀም የኢትዮጵያ የአሽከርካሪ ትምህርት ቤቶችን የወደፊት ገጽታ ለመቀየር መንገድ እንጠርጣለን።",
+    "empty": "ሙሉ የ'ስለ እኛ' ታሪክ በመነሻ መረጃው የለም። ሲሰጥ በዳታ ወይም በመልእክቶች ያክሉት።"
+  },
+  "blogsPage": {
+    "eyebrow": "ብሎጎች",
+    "title": "የማሽከርከር ማስታወሻዎች",
+    "subtitle": "ምክሮች፣ መመሪያዎች እና የትምህርት ቤቱ ዝመናዎች።",
+    "empty": "እስካሁን የብሎግ ጽሑፍ አልተሰጠም። በዳታ ወይም በመልእክቶች ያክሉት።"
+  },
+  "legalPage": {
+    "privacyTitle": "የግላዊነት መመሪያ",
+    "termsTitle": "አገልግሎት ውል",
+    "refundTitle": "የተመላሽ ገንዘብ መመሪያ",
+    "empty": "ይህ የፖሊሲ ጽሑፍ በመነሻ መረጃው አልተሰጠም። ከመልቀቁ በፊት የፀደቀውን ህጋዊ ጽሑፍ ያክሉ።",
+    "updated": "መጨረሻ የተሻሻለው፡ {date}"
+  },
+  "metadata": {
+    "siteTitle": "ኤም ኤም የአሽከርካሪዎች ማሰልጠኛ",
+    "siteDescription": "በአዳማ፣ ኢትዮጵያ ከኤም ኤም የአሽከርካሪዎች ማሰልጠኛ ጋር ማሽከርከር ይማሩ። መኪና (ማንዋል)፣ መኪና (አውቶማቲክ)፣ ሞተር ብስክሌት እና ስኩተር ኮርሶች።",
+    "home": { "title": "አብረን ማሽከርከር እንማር", "description": "ዘመናዊ የድረ-ገጽ ቴክኖሎጂን በመጠቀም የኢትዮጵያ የአሽከርካሪ ትምህርት ቤቶችን የወደፊት ገጽታ ለመቀየር መንገድ እንጠርጣለን።" },
+    "about": { "title": "ስለ እኛ", "description": "ስለ ኤም ኤም የአሽከርካሪዎች ማሰልጠኛ በአዳማ፣ ኢትዮጵያ ይወቁ።" },
+    "courses": { "title": "ኮርሶች", "description": "መኪና (ማንዋል)፣ መኪና (አውቶማቲክ)፣ ሞተር ብስክሌት እና ስኩተር ኮርሶች።" },
+    "vehicles": { "title": "ተሽከርካሪዎች", "description": "በኤም ኤም የአሽከርካሪዎች ማሰልጠኛ የሚያገለግሉ የስልጠና ተሽከርካሪዎች።" },
+    "pricing": { "title": "ዋጋ", "description": "መኪና (ማንዋል) ለ5 ቀናት 18,000 ብር ነው። ለሌሎች ኮርሶች ዋጋ ያግኙን።" },
+    "gallery": { "title": "ጋለሪ", "description": "የተሽከርካሪዎች፣ ክፍሎች እና ፈተናዎች ፎቶዎች።" },
+    "classroom": { "title": "ክፍል", "description": "የቲዎሪ ትምህርቶች እና የፈተና ዝግጅት።" },
+    "readOnline": { "title": "በመስመር ላይ ያንብቡ", "description": "የመንገድ ህግ፣ ምልክቶች እና የቲዎሪ ቁሳቁሶች።" },
+    "quiz": { "title": "ፈተና", "description": "የመንገድ ምልክት እና ደህንነት እውቀትዎን ይፈትኑ።" },
+    "contact": { "title": "ያግኙን", "description": "ኤም ኤም የአሽከርካሪዎች ማሰልጠኛን በአዳማ፣ ኢትዮጵያ ያግኙ። ስልክ 0221100729።" },
+    "booking": { "title": "ይመዝገቡ", "description": "ከኤም ኤም የአሽከርካሪዎች ማሰልጠኛ ጋር ኮርስ ይያዙ።" },
+    "students": { "title": "ተማሪዎች", "description": "የተማሪዎች የስኬት ታሪኮች።" },
+    "reviews": { "title": "አስተያየቶች", "description": "የተማሪዎች አስተያየቶች።" },
+    "blogs": { "title": "ብሎጎች", "description": "የማሽከርከር ምክሮች እና ዝመናዎች።" },
+    "privacy": { "title": "የግላዊነት መመሪያ", "description": "የኤም ኤም የግላዊነት መመሪያ።" },
+    "terms": { "title": "አገልግሎት ውል", "description": "የኤም ኤም አገልግሎት ውል።" },
+    "refund": { "title": "የተመላሽ ገንዘብ መመሪያ", "description": "የኤም ኤም የተመላሽ ገንዘብ መመሪያ።" },
+    "notFound": { "title": "ገጽ አልተገኘም", "description": "የሚፈልጉት ገጽ የለም።" }
+  }
+}

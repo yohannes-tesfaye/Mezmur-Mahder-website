@@ -1,0 +1,519 @@
+{
+  "common": {
+    "schoolName": "MM Driving School",
+    "tagline": "Learn to drive with us",
+    "phone": "0221100729",
+    "email": "mmplc2757@gmail.com",
+    "address": "Adama, Ethiopia",
+    "bookNow": "Book Now",
+    "enrollNow": "Enroll Now",
+    "contactUs": "Contact Us",
+    "call": "Call",
+    "learnMore": "Learn More",
+    "checkCourses": "Check Courses",
+    "viewAll": "View All",
+    "viewDetails": "View details",
+    "submit": "Submit",
+    "sending": "Sending...",
+    "thankYou": "Thank you!",
+    "readOnline": "Read Online",
+    "download": "Download PDF",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next",
+    "loading": "Loading...",
+    "required": "Required",
+    "language": "Language",
+    "back": "Back",
+    "continue": "Continue",
+    "confirm": "Confirm",
+    "retry": "Retry",
+    "mostPopular": "Most popular",
+    "getDirections": "Get Directions",
+    "all": "All",
+    "yearsExp": "{years}+ years",
+    "priceOnRequest": "Contact us for price",
+    "duration": "Duration",
+    "price": "Price",
+    "todo": "TODO",
+    "formError": "Something went wrong. Please try again.",
+    "menu": "Menu",
+    "skipToContent": "Skip to content",
+    "primaryNav": "Primary",
+    "openInMaps": "Open in Maps",
+    "watchVideo": "Watch on YouTube"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "courses": "Courses",
+    "vehicles": "Vehicles",
+    "licenses": "Licenses",
+    "pricing": "Pricing",
+    "gallery": "Gallery",
+    "classroom": "Classroom",
+    "readOnline": "Read Online",
+    "quiz": "Quiz",
+    "students": "Students",
+    "reviews": "Reviews",
+    "contact": "Contact Us",
+    "booking": "Enroll Now",
+    "enrollNow": "Enroll Now",
+    "blogs": "Blogs",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "refund": "Refund Policy",
+    "menu": "Menu",
+    "categories": "Categories",
+    "branches": "Branches"
+  },
+  "hero": {
+    "eyebrow": "Be ready to get pro",
+    "title": "Learn to Drive with Us",
+    "titleAccent": "with Us",
+    "subtitle": "Paving the way to revolutionize the future of Ethiopian driving schools through state-of-the-art web technology.",
+    "checkCourses": "Check Courses",
+    "learnMore": "Learn More",
+    "scroll": "Scroll",
+    "imageAlt": "Driving instructor guiding a learner in a training car"
+  },
+  "marquee": {
+    "carManual": "Car (Manual)",
+    "carAuto": "Car (Auto)",
+    "bike": "Bike",
+    "scooter": "Scooter",
+    "trust1": "6,570 graduates",
+    "trust2": "56 instructors",
+    "trust3": "11 years in the industry",
+    "trust4": "550 current students"
+  },
+  "stats": {
+    "graduates": "Graduates",
+    "instructors": "Instructors",
+    "years": "Years in the industry",
+    "currentStudents": "Current students",
+    "title": "A school built on results"
+  },
+  "offer": {
+    "eyebrow": "What we offer",
+    "title": "What we offer you",
+    "subtitle": "Everything you need is probably one click away.",
+    "items": {
+      "anytime": {
+        "title": "Any Time, Any Place",
+        "description": "Access course materials from your phone or computer."
+      },
+      "instructors": {
+        "title": "Experienced Instructors",
+        "description": "Instructors with 10+ years of experience guide each lesson."
+      },
+      "license": {
+        "title": "Quick License",
+        "description": "With tech support and experienced instructors, you get your license faster."
+      },
+      "support": {
+        "title": "Unlimited Car Support",
+        "description": "Continuous vehicle and lesson support for every learner."
+      },
+      "video": {
+        "title": "Video Lectures",
+        "description": "Tired of old, boring books? Learn from video lessons on the resources page."
+      }
+    }
+  },
+  "vehicleCarousel": {
+    "eyebrow": "Fleet",
+    "title": "Train in vehicles that feel ready for the road",
+    "subtitle": "Swipe through the fleet and book the exact car or bike you want.",
+    "viewAll": "All vehicles"
+  },
+  "licensePreview": {
+    "eyebrow": "Courses",
+    "title": "Choose the course that matches your next chapter",
+    "subtitle": "Car (Manual), Car (Auto), Bike and Scooter — one click away.",
+    "book": "Book this course"
+  },
+  "team": {
+    "eyebrow": "Instructors",
+    "title": "Meet the professionals behind every pass",
+    "subtitle": "Lead coaches and specialists for car, bike, and theory.",
+    "empty": "Instructor profiles will be added when the school supplies names and photos."
+  },
+  "pricingPreview": {
+    "eyebrow": "Pricing",
+    "title": "Clear pricing in Ethiopian Birr",
+    "subtitle": "Car (Manual) is priced below. Ask us about the other categories."
+  },
+  "galleryTeaser": {
+    "eyebrow": "Gallery",
+    "title": "A glimpse of school life",
+    "subtitle": "Vehicles, classrooms, exams, and life at MM Driving School."
+  },
+  "reviewsCarousel": {
+    "eyebrow": "Reviews",
+    "title": "Stories from drivers who made it",
+    "subtitle": "Honest feedback from recent graduates."
+  },
+  "ctaBand": {
+    "title": "Get in touch with us to know more.",
+    "subtitle": "Enroll in minutes or call us with any question.",
+    "book": "Enroll Now",
+    "contact": "Contact Us"
+  },
+  "midCta": {
+    "title": "Ready to get pro?",
+    "subtitle": "Book your first lesson and start driving with confidence.",
+    "button": "Book Now"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions, answered",
+    "subtitle": "The three things students ask us most.",
+    "items": {
+      "location": {
+        "question": "Where are you located?",
+        "answer": "Summit, Gerji, and Ayat."
+      },
+      "different": {
+        "question": "What makes you different?",
+        "answer": "We use cutting-edge technology to help our students get their license."
+      },
+      "support": {
+        "question": "What about tech support?",
+        "answer": "Our experts help with your lessons and everything else, 24/7."
+      }
+    }
+  },
+  "youtube": {
+    "eyebrow": "Watch",
+    "title": "Check out our YouTube channel",
+    "subtitle": "See the school, the cars, and the lessons in action.",
+    "videoTitle": "MM Driving School on YouTube",
+    "watch": "Watch on YouTube"
+  },
+  "certified": {
+    "title": "Certified by",
+    "todo": "TODO: add the three real certification logos.",
+    "logoAlt": "Certification logo placeholder {index}"
+  },
+  "vehiclesPage": {
+    "eyebrow": "Fleet",
+    "title": "Vehicles built for learning",
+    "subtitle": "Filter by transmission, open a vehicle, then book it into the existing flow.",
+    "filters": {
+      "all": "All",
+      "manual": "Manual",
+      "automatic": "Automatic",
+      "motorbike": "Motorbike",
+      "other": "Other"
+    },
+    "filterLabel": "Vehicle filters",
+    "engine": "Engine",
+    "seats": "Seats",
+    "license": "Course",
+    "suits": "Best for",
+    "bookVehicle": "Book this vehicle",
+    "transmission": "Transmission",
+    "empty": "No vehicles match this filter yet."
+  },
+  "licensesPage": {
+    "eyebrow": "Courses",
+    "title": "Courses we teach",
+    "subtitle": "Car (Manual), Car (Auto), Bike and Scooter. Open a course for price and duration.",
+    "forWhom": "Who it is for",
+    "minAge": "Minimum age",
+    "vehicles": "Vehicles covered",
+    "requirements": "Requirements",
+    "duration": "Duration",
+    "price": "Price",
+    "years": "{age}+",
+    "book": "Book Now",
+    "detailsTodo": "Requirements were not supplied yet. Contact us for the document checklist.",
+    "contactForDetails": "Contact us for details."
+  },
+  "pricingPage": {
+    "eyebrow": "Pricing",
+    "title": "Prices that stay clear",
+    "subtitle": "Car (Manual) is Birr 18,000 for 5 days. Other categories: contact us for price.",
+    "categories": {
+      "car-manual": "Car (Manual)",
+      "car-auto": "Car (Auto)",
+      "bike": "Bike",
+      "scooter": "Scooter"
+    },
+    "book": "Book Now",
+    "contact": "Contact Us",
+    "perPackage": "per course",
+    "priceTodo": "Contact us for the current price and schedule.",
+    "filterLabel": "Pricing categories"
+  },
+  "studentsPage": {
+    "eyebrow": "Students",
+    "title": "Graduates on the road",
+    "subtitle": "Success stories from learners who trained with us.",
+    "featured": "Featured graduate",
+    "licenseObtained": "License obtained",
+    "empty": "Student profiles and photos were not supplied. This section will return when real, consented profiles are added."
+  },
+  "galleryPage": {
+    "eyebrow": "Gallery",
+    "title": "Moments from the school",
+    "subtitle": "Filter by category. Tap any image for a full lightbox.",
+    "filters": {
+      "all": "All",
+      "students": "Students",
+      "vehicles": "Vehicles",
+      "classroom": "Classrooms",
+      "exams": "Exams"
+    },
+    "empty": "No photos in this category yet.",
+    "studentsEmpty": "Student photos were not supplied yet. Vehicles, classrooms and exams are ready to browse."
+  },
+  "classroomPage": {
+    "eyebrow": "Classroom",
+    "title": "Theory that sticks",
+    "subtitle": "Schedules, instructors, and what to expect before you sit the exams.",
+    "scheduleTitle": "Weekly schedule",
+    "schedule": {
+      "mon": "Mon–Wed · Road signs & rules · 9:00–11:00",
+      "thu": "Thu · Hazard perception · 14:00–16:00",
+      "sat": "Sat · Exam simulation · 10:00–12:00"
+    },
+    "taughtTitle": "What we teach",
+    "taught": {
+      "signs": "Road signs and markings",
+      "priority": "Right of way and junctions",
+      "safety": "Defensive driving habits",
+      "docs": "Documents and exam process"
+    },
+    "examsTitle": "Exams information",
+    "examsBody": "We prepare you for theory and practical exams with mock sessions, document checklists, and calm coaching.",
+    "testDayTitle": "Test day expectations",
+    "testDayBody": "Arrive early, bring ID and medical papers, breathe, and drive the way you practiced — steady and observant.",
+    "instructorsTitle": "Instructors",
+    "instructorsEmpty": "Instructor profiles will appear here when names and photos are supplied."
+  },
+  "libraryPage": {
+    "eyebrow": "Library",
+    "title": "Read online",
+    "subtitle": "Highway code, road signs, and theory primers. Open in the reader or download the PDF.",
+    "openReader": "Open reader",
+    "fullscreen": "Full screen",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "page": "Page {current} of {total}",
+    "fallback": "Open in browser viewer",
+    "loadingReader": "Loading reader…",
+    "loadingPdf": "Loading PDF…",
+    "previousPage": "Previous page",
+    "nextPage": "Next page"
+  },
+  "quizPage": {
+    "eyebrow": "Quiz",
+    "title": "Test yourself",
+    "subtitle": "Pick a topic. Answer one question at a time. Results stay in this browser.",
+    "start": "Start quiz",
+    "questionOf": "Question {current} of {total}",
+    "submitAnswer": "Check answer",
+    "nextQuestion": "Next question",
+    "seeResults": "See results",
+    "score": "Your score",
+    "grade": "Grade",
+    "correct": "Correct",
+    "incorrect": "Incorrect",
+    "breakdown": "Answer breakdown",
+    "lastSaved": "Last result saved locally",
+    "pickTopic": "Choose a topic"
+  },
+  "reviewsPage": {
+    "eyebrow": "Reviews",
+    "title": "What students say",
+    "subtitle": "Ratings and notes from people who trained here.",
+    "empty": "Testimonials were not supplied in the source brief. This section is hidden until real reviews are added."
+  },
+  "contactPage": {
+    "eyebrow": "Contact",
+    "title": "Let’s talk about your license",
+    "subtitle": "Send a short message or find us on the map.",
+    "formTitle": "Send a message",
+    "name": "Name",
+    "phone": "Phone",
+    "message": "Message",
+    "send": "Send message",
+    "success": "Message sent — we will reply soon.",
+    "details": "Contact details",
+    "address": "Address",
+    "social": "Social",
+    "map": "Find us",
+    "callNow": "Call now",
+    "emailNow": "Email us",
+    "errors": {
+      "name": "Please enter your name.",
+      "phone": "Please enter a valid phone number.",
+      "message": "Please write a short message.",
+      "server": "We could not send your message. Please try again."
+    },
+    "subject": "Website contact"
+  },
+  "booking": {
+    "eyebrow": "Booking",
+    "title": "Book your course",
+    "subtitle": "Step through course, vehicle preference, branch, and phone. We confirm your schedule when we call back.",
+    "steps": {
+      "license": "Course",
+      "vehicle": "Vehicle",
+      "branch": "Branch",
+      "contact": "Contact",
+      "confirm": "Confirm"
+    },
+    "phoneLabel": "Phone number",
+    "phonePlaceholder": "09XX XXX XXX",
+    "courseLabel": "Course",
+    "coursePlaceholder": "Select a course",
+    "branchLabel": "Preferred branch",
+    "branchOptional": "Optional — pick the closest branch",
+    "vehicleLabel": "Vehicle or transmission",
+    "vehicleHint": "Helps us match a car or bike. Your course selection still drives the booking.",
+    "submit": "Confirm booking",
+    "success": "Thank you! We received your booking and will call you back shortly.",
+    "scheduleNote": "Exact lesson times are confirmed by phone — nothing is charged here.",
+    "errors": {
+      "phoneRequired": "Phone number is required.",
+      "phoneInvalid": "Please enter a valid phone number.",
+      "courseRequired": "Please select a course.",
+      "server": "We could not save your booking. Please try again."
+    }
+  },
+  "footer": {
+    "description": "MM Driving School helps learners in Adama and beyond earn their license with confidence.",
+    "quickLinks": "Quick links",
+    "courses": "Courses",
+    "contact": "Contact",
+    "address": "Address",
+    "certifiedBy": "Certified by",
+    "social": "Social",
+    "languages": "Languages",
+    "backToTop": "Back to top",
+    "youtube": "YouTube",
+    "copyright": "© {year} {name}. All rights reserved.",
+    "courseManual": "Car (Manual)",
+    "courseAuto": "Car (Auto)",
+    "courseBike": "Bike",
+    "courseScooter": "Scooter"
+  },
+  "branches": {
+    "title": "Nearest branch",
+    "subtitle": "Find a branch close to you.",
+    "address": "Address",
+    "phone": "Phone",
+    "mapPlaceholder": "Map placeholder",
+    "noBranches": "No branches found for this area.",
+    "summit": "Summit",
+    "gerji": "Gerji",
+    "ayat": "Ayat"
+  },
+  "states": {
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "The page you are looking for does not exist or has moved.",
+    "errorTitle": "Something went wrong",
+    "errorBody": "An unexpected error occurred. Please try again.",
+    "loading": "Loading…",
+    "emptyTitle": "Coming soon",
+    "emptyBody": "This content is not available yet."
+  },
+  "aboutPage": {
+    "eyebrow": "About us",
+    "title": "MM Driving School",
+    "body": "Paving the way to revolutionize the future of Ethiopian driving schools through state-of-the-art web technology.",
+    "empty": "The full about story is not in the source brief yet. Add it in data or messages when supplied."
+  },
+  "blogsPage": {
+    "eyebrow": "Blogs",
+    "title": "Driving notes",
+    "subtitle": "Tips, guides, and school updates.",
+    "empty": "No blog posts were supplied yet. Add them in data or messages."
+  },
+  "legalPage": {
+    "privacyTitle": "Privacy Policy",
+    "termsTitle": "Terms & Conditions",
+    "refundTitle": "Refund Policy",
+    "empty": "This policy text was not supplied in the source brief. Add the approved legal copy before launch.",
+    "updated": "Last updated: {date}"
+  },
+  "metadata": {
+    "siteTitle": "MM Driving School",
+    "siteDescription": "Learn to drive with MM Driving School in Adama, Ethiopia. Car (Manual), Car (Auto), Bike and Scooter courses.",
+    "home": {
+      "title": "Learn to Drive with Us",
+      "description": "Paving the way to revolutionize the future of Ethiopian driving schools through state-of-the-art web technology."
+    },
+    "about": {
+      "title": "About Us",
+      "description": "Learn about MM Driving School in Adama, Ethiopia."
+    },
+    "courses": {
+      "title": "Courses",
+      "description": "Car (Manual), Car (Auto), Bike and Scooter courses at MM Driving School."
+    },
+    "vehicles": {
+      "title": "Vehicles",
+      "description": "Training vehicles used by MM Driving School."
+    },
+    "pricing": {
+      "title": "Pricing",
+      "description": "Car (Manual) is Birr 18,000 for 5 days. Contact us for other course prices."
+    },
+    "gallery": {
+      "title": "Gallery",
+      "description": "Photos of vehicles, classrooms and exams at MM Driving School."
+    },
+    "classroom": {
+      "title": "Classroom",
+      "description": "Theory lessons and exam preparation at MM Driving School."
+    },
+    "readOnline": {
+      "title": "Read Online",
+      "description": "Highway code, road signs and theory materials."
+    },
+    "quiz": {
+      "title": "Quiz",
+      "description": "Test your road-sign and safe-driving knowledge."
+    },
+    "contact": {
+      "title": "Contact Us",
+      "description": "Contact MM Driving School in Adama, Ethiopia. Phone 0221100729."
+    },
+    "booking": {
+      "title": "Enroll Now",
+      "description": "Book a course with MM Driving School."
+    },
+    "students": {
+      "title": "Students",
+      "description": "Student success stories at MM Driving School."
+    },
+    "reviews": {
+      "title": "Reviews",
+      "description": "Reviews from MM Driving School students."
+    },
+    "blogs": {
+      "title": "Blogs",
+      "description": "Driving tips and school updates."
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "description": "Privacy policy for MM Driving School."
+    },
+    "terms": {
+      "title": "Terms & Conditions",
+      "description": "Terms and conditions for MM Driving School."
+    },
+    "refund": {
+      "title": "Refund Policy",
+      "description": "Refund policy for MM Driving School."
+    },
+    "notFound": {
+      "title": "Page not found",
+      "description": "The page you are looking for does not exist."
+    }
+  }
+}

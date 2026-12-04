@@ -1,0 +1,104 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Course {
+  id           String   @id @default(cuid())
+  slug         String   @unique
+  title        String
+  description  String?
+  licenseType  String?
+  durationWeeks Int?
+  requirements String?
+  icon         String?
+  vehicles     Vehicle[]
+  bookings     Booking[]
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([slug])
+  @@index([licenseType])
+}
+
+model Branch {
+  id               String            @id @default(cuid())
+  name             String
+  address          String
+  phone            String
+  area             String?
+  lat              Float?
+  lng              Float?
+  bookings         Booking[]
+  callbackRequests CallbackRequest[]
+  messages         Message[]
+  createdAt        DateTime          @default(now())
+  updatedAt        DateTime          @updatedAt
+
+  @@index([area])
+  @@index([name])
+}
+
+model Vehicle {
+  id        String   @id @default(cuid())
+  name      String
+  category  String
+  courseId  String?
+  course    Course?  @relation(fields: [courseId], references: [id], onDelete: SetNull)
+  priceMin  Int?
+  priceMax  Int?
+  branchId  String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([category])
+  @@index([courseId])
+}
+
+model Booking {
+  id        String   @id @default(cuid())
+  phone     String
+  courseId  String?
+  course    Course?  @relation(fields: [courseId], references: [id], onDelete: SetNull)
+  branchId  String?
+  branch    Branch?  @relation(fields: [branchId], references: [id], onDelete: SetNull)
+  status    String   @default("pending")
+  createdAt DateTime @default(now())
+
+  @@index([phone])
+  @@index([createdAt])
+  @@index([courseId])
+  @@index([branchId])
+}
+
+model CallbackRequest {
+  id        String   @id @default(cuid())
+  name      String
+  phone     String
+  branchId  String?
+  branch    Branch?  @relation(fields: [branchId], references: [id], onDelete: SetNull)
+  status    String   @default("pending")
+  createdAt DateTime @default(now())
+
+  @@index([phone])
+  @@index([createdAt])
+}
+
+model Message {
+  id        String   @id @default(cuid())
+  name      String?
+  phone     String?
+  email     String?
+  subject   String?
+  body      String
+  branchId  String?
+  branch    Branch?  @relation(fields: [branchId], references: [id], onDelete: SetNull)
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+  @@index([branchId])
+}
