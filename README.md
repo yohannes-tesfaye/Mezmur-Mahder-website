@@ -32,7 +32,8 @@ npm run db:seed
 | Instructors | [`data/instructors.ts`](data/instructors.ts) |
 | Stats | [`data/stats.ts`](data/stats.ts) |
 | Library / PDFs | [`data/library.ts`](data/library.ts) + [`public/pdfs`](public/pdfs) |
-| Quiz questions | [`data/quizzes.ts`](data/quizzes.ts) |
+| Practice quiz questions | [`data/quizzes/`](data/quizzes/) (topic files) and [`data/quizzes.ts`](data/quizzes.ts) re-exports |
+| Road signs (learn + sign quiz) | [`data/road-signs.ts`](data/road-signs.ts) + sign images in [`public/images/signs/`](public/images/signs/) |
 | Phone / email / branches | [`lib/site-config.ts`](lib/site-config.ts) |
 
 ## Translations
@@ -58,6 +59,8 @@ Swap Unsplash URLs for your photography. Key slots:
 
 Prefer placing final assets under `public/images/` and updating paths accordingly.
 
+Road sign placeholders (replace these): `public/images/signs/stop.svg`, `yield.svg`, `no-entry.svg`, `speed-50.svg`, `curve.svg`, `pedestrian.svg`, `children.svg`, `parking.svg`, `hospital.svg`, `fuel.svg`.
+
 ## PDFs
 
 1. Drop files into `public/pdfs/`
@@ -65,9 +68,12 @@ Prefer placing final assets under `public/images/` and updating paths accordingl
 
 Placeholder PDFs currently ship for the reader UI.
 
-## Quiz questions
+## Practice quizzes (and road signs)
 
-Edit `data/quizzes.ts`. Each topic needs `id`, `title`, `description`, and `questions` with `prompt`, `choices`, and `answerIndex`. Last results save to `localStorage` under `ethiodrive-quiz-results`.
+- Edit practice quiz topics in `data/quizzes/` (one file per topic) and `data/quizzes/index.ts`. Each question needs localized `prompt`, `choices`, `answerIndex`, and optional `explanation`. Re-export is provided by `data/quizzes.ts`.
+- Road sign entries: `data/road-signs.ts` (group: `warning` | `regulatory` | `information`, localized `name`/`meaning`, `imagePath`). Replace placeholder SVGs in `public/images/signs/` with approved/licensed assets (keep filenames/paths in sync or update data).
+- **TODO-VERIFY policy:** content marked `TODO-VERIFY` (and machine-assisted translations) must be reviewed by an instructor/native speaker before production use.
+- Practice results/attempt summaries are stored in `localStorage` (keys under `ethiodrive-quiz-results*`).
 
 ## Booking
 

@@ -606,6 +606,14 @@
     "retry": "Irra deebi'i",
     "mockExam": "Qormaata fakkii",
     "correct": "Sirrii",
-    "incorrect": "Dogoggora"
+    "incorrect": "Dogoggora",
+    "learnSigns": "Mallattoo karaa baradhu",
+    "learnSignsDesc": "Gosaatiin ilaaladhu. Suuran fakkii dha — public/images/signs keessatti bakka buusi.",
+    "filterAll": "Hunda",
+    "groupWarning": "Akeekkachiisa",
+    "groupRegulatory": "Seera",
+    "groupInformation": "Odeeffannoo",
+    "signQuiz": "Gaaffii mallattoo",
+    "signQuizDesc": "Hiika mallattoo suuraa irraa beekaa."
   }
 }

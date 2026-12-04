@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Children crossing placeholder">
+  <polygon points="60,15 105,100 15,100" fill="#facc15" stroke="#111" stroke-width="3"/>
+  <circle cx="45" cy="50" r="6" fill="#111"/><circle cx="75" cy="55" r="5" fill="#111"/>
+  <path d="M45 56 L45 75 M40 65 L50 65 M75 60 L75 78 M70 70 L80 70" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+</svg>

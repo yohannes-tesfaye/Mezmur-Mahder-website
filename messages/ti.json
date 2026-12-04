@@ -606,6 +606,14 @@
     "retry": "እንደገና",
     "mockExam": "ፈተና",
     "correct": "ትኽክል",
-    "incorrect": "ጌጋ"
+    "incorrect": "ጌጋ",
+    "learnSigns": "ምልክታት መንገዲ ተማሃር",
+    "learnSignsDesc": "ብምድብ ርአ። ምስሊ ናሙና እዩ — ኣብ public/images/signs ተክእ።",
+    "filterAll": "ኩሉ",
+    "groupWarning": "መጠንቀቕታ",
+    "groupRegulatory": "ሕጊ",
+    "groupInformation": "ሓበሬታ",
+    "signQuiz": "ሕቶ ምልክት",
+    "signQuizDesc": "ትርጉም ምልክት ካብ ምስሊ ፍለጥ።"
   }
 }

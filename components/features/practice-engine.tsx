@@ -3,7 +3,9 @@
 import { useEffect, useMemo, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { useTranslations } from "next-intl";
+import Image from "next/image";
 import { practiceQuizTopics, type QuizTopic } from "@/data/quizzes";
+import { roadSigns, type RoadSignGroup } from "@/data/road-signs";
 import { useDataLocale } from "@/lib/use-data-locale";
 import { QUIZ_STORAGE_KEY } from "@/lib/constants";
 import { useLocalStorage } from "@/hooks/useLocalStorage";
@@ -37,6 +39,9 @@ export function PracticeEngine() {
   const [answers, setAnswers] = useState<(number | null)[]>([]);
   const [done, setDone] = useState(false);
   const [timeLeft, setTimeLeft] = useState<number | null>(null); // seconds
+  const [announcement, setAnnouncement] = useState("");
+  const [signFilter, setSignFilter] = useState<RoadSignGroup | "all">("all");
+  const [lightboxSign, setLightboxSign] = useState<(typeof roadSigns)[number] | null>(null);
 
   const question = questions[qi];
   const progress = questions.length > 0 ? ((qi + (done ? 1 : 0)) / questions.length) * 100 : 0;
@@ -51,6 +56,8 @@ export function PracticeEngine() {
     const id = setInterval(() => {
       setTimeLeft((s) => {
         if (s === null || s <= 1) return 0;
+        if (s === 301) setAnnouncement("5 minutes remaining");
+        if (s === 61) setAnnouncement("1 minute remaining");
         return s - 1;
       });
     }, 1000);
@@ -59,10 +66,15 @@ export function PracticeEngine() {
 
   useEffect(() => {
     if (mode === "mock" && timeLeft === 0 && !done && questions.length > 0) {
-      const t = setTimeout(() => setDone(true), 0);
+      const t = setTimeout(() => {
+        setDone(true);
+        setAnnouncement(`Time is up. Score ${calculateScore(answers, questions.map((q) => ({ id: q.id, answerIndex: q.answerIndex })))} out of ${questions.length}.`);
+      }, 0);
       return () => clearTimeout(t);
     }
-  }, [timeLeft, mode, done, questions.length]);
+  }, [timeLeft, mode, done, questions.length, answers, questions]);
+
+
 
   const startPractice = (tp: QuizTopic) => {
     setTopic(tp);
@@ -120,6 +132,36 @@ export function PracticeEngine() {
     }
   };
 
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (!topic || done) {
+        if (e.key === "Escape" && topic) { setTopic(null); setQuestions([]); }
+        return;
+      }
+      if (e.key === "Escape" && mode === "mock") {
+        if (window.confirm("Leave mock exam? Progress will be lost.")) { setTopic(null); setQuestions([]); setTimeLeft(null); }
+        return;
+      }
+      if (["1", "2", "3", "4"].includes(e.key)) {
+        const idx = parseInt(e.key, 10) - 1;
+        if (question && idx >= 0 && idx < tl(question.choices).length) setSelected(idx);
+      }
+      if (e.key === "Enter") {
+        if (mode === "practice" && !checked && selected != null) checkAnswer();
+        else if (selected != null) next();
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [topic, done, mode, checked, selected, question, tl, checkAnswer, next]);
+
+  useEffect(() => {
+    if (done && questions.length > 0 && !(mode === "mock" && timeLeft === 0)) {
+      const t = setTimeout(() => setAnnouncement(`Score ${score} out of ${questions.length}`), 0);
+      return () => clearTimeout(t);
+    }
+  }, [done, score, questions.length, mode, timeLeft]);
+
   const formatTime = (s: number) => {
     const m = Math.floor(s / 60);
     const sec = s % 60;
@@ -130,18 +172,22 @@ export function PracticeEngine() {
     <main className="section-pad">
       <div className="container-site max-w-3xl">
         <SectionHeading eyebrow={t("eyebrow")} title={t("title")} subtitle={t("subtitle")} className="mb-8" />
+        <div aria-live="polite" aria-atomic="true" className="sr-only">{announcement}</div>
         {!topic ? (
           <div>
             <h2 className="mb-4 font-display text-xl">{t("pickTopic")}</h2>
             {history.length > 0 ? (
               <div className="mb-6 rounded-2xl border border-border/70 bg-card p-4 text-sm">
-                <p className="mb-2 font-medium">Your grades</p>
-                <ul className="space-y-1 text-muted-foreground">
-                  {history.slice(-5).reverse().map((h, i) => {
-                    const tp = practiceQuizTopics.find((x) => x.id === h.topicId);
+                <p className="mb-2 font-medium">Your grades (per topic)</p>
+                <ul className="space-y-2 text-muted-foreground">
+                  {practiceQuizTopics.map((tp) => {
+                    const attempts = history.filter((h) => h.topicId === tp.id);
+                    if (attempts.length === 0) return null;
+                    const best = attempts.reduce((b, a) => (a.score / a.total > b.score / b.total ? a : b), attempts[0]);
+                    const last = attempts[attempts.length - 1];
                     return (
-                      <li key={`${h.at}-${i}`}>
-                        {tp ? tr(tp.title) : h.topicId}: {h.score}/{h.total} {h.mode === "mock" ? "(mock)" : ""}
+                      <li key={tp.id}>
+                        <span className="font-medium text-foreground">{tr(tp.title)}</span>: attempts {attempts.length}, best {best.score}/{best.total}, last {last.score}/{last.total}
                       </li>
                     );
                   })}
@@ -165,6 +211,63 @@ export function PracticeEngine() {
               ))}
             </div>
             <p className="mt-4 text-xs text-muted-foreground">{t("mockInfo")}</p>
+
+            <section className="mt-10 border-t border-border/70 pt-8">
+              <h2 className="font-display text-xl">{t("learnSigns")}</h2>
+              <p className="mt-1 text-sm text-muted-foreground">{t("learnSignsDesc")}</p>
+              <div className="mt-4 flex flex-wrap gap-2">
+                {(["all", "warning", "regulatory", "information"] as const).map((g) => (
+                  <Button
+                    key={g}
+                    size="sm"
+                    variant={signFilter === g ? "default" : "outline"}
+                    className={signFilter === g ? "bg-brand text-brand-foreground hover:bg-brand/90" : ""}
+                    onClick={() => setSignFilter(g)}
+                  >
+                    {g === "all" ? t("filterAll") : t(`group${g.charAt(0).toUpperCase() + g.slice(1)}` as never)}
+                  </Button>
+                ))}
+              </div>
+              <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {roadSigns
+                  .filter((s) => signFilter === "all" || s.group === signFilter)
+                  .map((s) => (
+                    <button
+                      key={s.id}
+                      type="button"
+                      onClick={() => setLightboxSign(s)}
+                      className="flex flex-col items-center rounded-2xl border border-border/70 bg-card p-4 text-left transition hover:border-brand"
+                    >
+                      <div className="relative h-24 w-24 shrink-0">
+                        <Image src={s.imagePath} alt={tr(s.name)} fill className="object-contain" sizes="96px" />
+                      </div>
+                      <p className="mt-3 font-medium">{tr(s.name)}</p>
+                      <p className="mt-1 line-clamp-2 text-xs text-muted-foreground">{tr(s.meaning)}</p>
+                    </button>
+                  ))}
+              </div>
+            </section>
+
+            {lightboxSign ? (
+              <div
+                className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4"
+                role="dialog"
+                aria-modal="true"
+                onClick={() => setLightboxSign(null)}
+              >
+                <div
+                  className="max-w-md rounded-2xl bg-card p-6 shadow-lg"
+                  onClick={(e) => e.stopPropagation()}
+                >
+                  <div className="relative mx-auto h-40 w-40">
+                    <Image src={lightboxSign.imagePath} alt={tr(lightboxSign.name)} fill className="object-contain" sizes="160px" />
+                  </div>
+                  <h3 className="mt-4 font-display text-xl">{tr(lightboxSign.name)}</h3>
+                  <p className="mt-2 text-sm text-muted-foreground">{tr(lightboxSign.meaning)}</p>
+                  <Button className="mt-4" onClick={() => setLightboxSign(null)}>{tc("close")}</Button>
+                </div>
+              </div>
+            ) : null}
           </div>
         ) : (
           <div className="rounded-3xl border border-border/70 bg-card p-5 md:p-8">

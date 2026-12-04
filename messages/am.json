@@ -606,6 +606,14 @@
     "retry": "እንደገና",
     "mockExam": "ሙከራ ፈተና",
     "correct": "ትክክል",
-    "incorrect": "ትክክል አይደለም"
+    "incorrect": "ትክክል አይደለም",
+    "learnSigns": "የመንገድ ምልክቶችን ይማሩ",
+    "learnSignsDesc": "በምድብ ይመልከቱ። ምስሎች ናሙና ናቸው — በ public/images/signs ይተኩ።",
+    "filterAll": "ሁሉም",
+    "groupWarning": "ማስጠንቀቂያ",
+    "groupRegulatory": "ደንብ",
+    "groupInformation": "መረጃ",
+    "signQuiz": "የምልክት ጥያቄ",
+    "signQuizDesc": "ከምስሉ የምልክቱን ትርጉም ይለዩ።"
   }
 }

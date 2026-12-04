@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Pedestrian crossing placeholder">
+  <polygon points="60,15 105,100 15,100" fill="#facc15" stroke="#111" stroke-width="3"/>
+  <circle cx="60" cy="45" r="8" fill="#111"/>
+  <path d="M60 53 L60 75 M50 60 L70 60 M55 90 L60 75 L65 90" fill="none" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+</svg>

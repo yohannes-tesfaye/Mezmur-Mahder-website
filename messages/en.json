@@ -605,6 +605,14 @@
     "retry": "Retry",
     "mockExam": "Mock exam",
     "correct": "Correct",
-    "incorrect": "Incorrect"
+    "incorrect": "Incorrect",
+    "learnSigns": "Learn road signs",
+    "learnSignsDesc": "Browse signs by category. Images are placeholders — replace in public/images/signs.",
+    "filterAll": "All",
+    "groupWarning": "Warning",
+    "groupRegulatory": "Regulatory",
+    "groupInformation": "Information",
+    "signQuiz": "Sign quiz",
+    "signQuizDesc": "Identify the sign meaning from the image."
   }
 }
