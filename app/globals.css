@@ -56,38 +56,46 @@
 }
 
 :root {
-  /* Premium automotive: near-black + warm amber copper */
-  --brand: oklch(0.72 0.14 65);
-  --brand-foreground: oklch(0.18 0.02 55);
-  --ink: oklch(0.16 0.015 55);
-  --ink-soft: oklch(0.32 0.02 55);
-  --surface: oklch(0.985 0.005 85);
-  --surface-elevated: oklch(1 0 0);
+  /* MM Driving School — navy, royal blue, electric yellow */
+  --navy-deep: #0a1230;
+  --navy-surface: #121c45;
+  --royal-blue: #2748e8;
+  --yellow-accent: #ffc83d;
+  --soft-gray: #f3f5fa;
+  --text-on-light: #0f1733;
+  --text-on-dark: #e8ecfa;
 
-  --background: oklch(0.985 0.005 85);
-  --foreground: oklch(0.16 0.015 55);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.16 0.015 55);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.16 0.015 55);
-  --primary: oklch(0.72 0.14 65);
-  --primary-foreground: oklch(0.18 0.02 55);
-  --secondary: oklch(0.94 0.01 75);
-  --secondary-foreground: oklch(0.22 0.02 55);
-  --muted: oklch(0.945 0.008 80);
-  --muted-foreground: oklch(0.48 0.02 55);
-  --accent: oklch(0.94 0.02 70);
-  --accent-foreground: oklch(0.22 0.02 55);
+  --brand: var(--yellow-accent);
+  --brand-foreground: #0a1230;
+  --ink: var(--navy-deep);
+  --ink-soft: #243060;
+  --surface: #ffffff;
+  --surface-elevated: #ffffff;
+
+  --background: #ffffff;
+  --foreground: var(--text-on-light);
+  --card: #ffffff;
+  --card-foreground: var(--text-on-light);
+  --popover: #ffffff;
+  --popover-foreground: var(--text-on-light);
+  --primary: var(--yellow-accent);
+  --primary-foreground: #0a1230;
+  --secondary: var(--soft-gray);
+  --secondary-foreground: var(--text-on-light);
+  --muted: #eef1f8;
+  --muted-foreground: #3d4a66;
+  --accent: #e8ecfa;
+  --accent-foreground: var(--text-on-light);
   --destructive: oklch(0.55 0.2 25);
-  --border: oklch(0.88 0.01 75);
-  --input: oklch(0.88 0.01 75);
-  --ring: oklch(0.72 0.14 65);
+  --border: #d8ddea;
+  --input: #d8ddea;
+  --ring: var(--royal-blue);
 
-  --chart-1: oklch(0.72 0.14 65);
-  --chart-2: oklch(0.45 0.04 55);
-  --chart-3: oklch(0.35 0.03 55);
-  --chart-4: oklch(0.28 0.02 55);
-  --chart-5: oklch(0.2 0.02 55);
+  --chart-1: var(--yellow-accent);
+  --chart-2: var(--royal-blue);
+  --chart-3: var(--navy-surface);
+  --chart-4: #3d5ce8;
+  --chart-5: #1a2666;
 
   --radius: 0.75rem;
   --radius-sm-token: 0.375rem;
@@ -99,19 +107,19 @@
   --radius-4xl-token: 2.25rem;
   --radius-pill-token: 9999px;
 
-  --sidebar: oklch(0.98 0.005 85);
-  --sidebar-foreground: oklch(0.16 0.015 55);
-  --sidebar-primary: oklch(0.72 0.14 65);
-  --sidebar-primary-foreground: oklch(0.18 0.02 55);
-  --sidebar-accent: oklch(0.94 0.01 75);
-  --sidebar-accent-foreground: oklch(0.22 0.02 55);
-  --sidebar-border: oklch(0.88 0.01 75);
-  --sidebar-ring: oklch(0.72 0.14 65);
+  --sidebar: var(--soft-gray);
+  --sidebar-foreground: var(--text-on-light);
+  --sidebar-primary: var(--yellow-accent);
+  --sidebar-primary-foreground: #0a1230;
+  --sidebar-accent: #e8ecfa;
+  --sidebar-accent-foreground: var(--text-on-light);
+  --sidebar-border: #d8ddea;
+  --sidebar-ring: var(--royal-blue);
 
   /* spacing tokens (density pass) */
-  --section-py-mobile: 2.5rem;
-  --section-py-tablet: 3.5rem;
-  --section-py-desktop: 4.5rem;
+  --section-py-mobile: 3rem;
+  --section-py-tablet: 4rem;
+  --section-py-desktop: 5.5rem;
   --section-pad: var(--section-py-mobile);
   --container: 1400px;
   --gap-mobile: 0.75rem;
@@ -119,39 +127,39 @@
   --gap-desktop: 1.5rem;
   --card-pad-mobile: 1rem;
   --card-pad-desktop: 1.5rem;
-  --text-display: clamp(2.5rem, 6vw, 5rem);
-  --text-h1: clamp(2rem, 4.5vw, 3.5rem);
-  --text-h2: clamp(1.6rem, 3vw, 2.5rem);
+  --text-display: clamp(3rem, 8vw, 7rem);
+  --text-h1: clamp(2.25rem, 5vw, 4.5rem);
+  --text-h2: clamp(1.8rem, 3.5vw, 3.5rem);
   --text-h3: clamp(1.25rem, 2vw, 1.75rem);
   --text-body: clamp(0.95rem, 1.1vw, 1.0625rem);
   --text-caption: clamp(0.75rem, 0.9vw, 0.875rem);
 }
 
 .dark {
-  --background: oklch(0.14 0.015 55);
-  --foreground: oklch(0.96 0.01 85);
-  --card: oklch(0.18 0.015 55);
-  --card-foreground: oklch(0.96 0.01 85);
-  --popover: oklch(0.18 0.015 55);
-  --popover-foreground: oklch(0.96 0.01 85);
-  --primary: oklch(0.78 0.13 70);
-  --primary-foreground: oklch(0.16 0.02 55);
-  --secondary: oklch(0.24 0.02 55);
-  --secondary-foreground: oklch(0.96 0.01 85);
-  --muted: oklch(0.24 0.02 55);
-  --muted-foreground: oklch(0.7 0.02 75);
-  --accent: oklch(0.24 0.02 55);
-  --accent-foreground: oklch(0.96 0.01 85);
+  --background: var(--navy-deep);
+  --foreground: var(--text-on-dark);
+  --card: var(--navy-surface);
+  --card-foreground: var(--text-on-dark);
+  --popover: var(--navy-surface);
+  --popover-foreground: var(--text-on-dark);
+  --primary: var(--yellow-accent);
+  --primary-foreground: #0a1230;
+  --secondary: #1a2652;
+  --secondary-foreground: var(--text-on-dark);
+  --muted: #1a2652;
+  --muted-foreground: #b8c2e8;
+  --accent: #1a2652;
+  --accent-foreground: var(--text-on-dark);
   --destructive: oklch(0.65 0.18 25);
-  --border: oklch(1 0 0 / 12%);
-  --input: oklch(1 0 0 / 14%);
-  --ring: oklch(0.78 0.13 70);
-  --surface: oklch(0.14 0.015 55);
-  --surface-elevated: oklch(0.2 0.015 55);
-  --ink: oklch(0.96 0.01 85);
-  --ink-soft: oklch(0.75 0.02 75);
-  --brand: oklch(0.78 0.13 70);
-  --brand-foreground: oklch(0.16 0.02 55);
+  --border: oklch(1 0 0 / 14%);
+  --input: oklch(1 0 0 / 16%);
+  --ring: var(--royal-blue);
+  --surface: var(--navy-deep);
+  --surface-elevated: var(--navy-surface);
+  --ink: var(--text-on-dark);
+  --ink-soft: #b8c2e8;
+  --brand: var(--yellow-accent);
+  --brand-foreground: #0a1230;
 }
 
 @media (min-width: 768px) {
@@ -220,7 +228,7 @@
   }
 
   ::selection {
-    background: color-mix(in oklch, var(--brand) 35%, transparent);
+    background: color-mix(in srgb, var(--brand) 35%, transparent);
   }
 }
 
@@ -335,8 +343,8 @@
 
   .hero-gradient {
     background:
-      linear-gradient(180deg, oklch(0.12 0.02 55 / 0.35) 0%, oklch(0.12 0.02 55 / 0.75) 55%, oklch(0.12 0.02 55 / 0.92) 100%),
-      linear-gradient(90deg, oklch(0.12 0.02 55 / 0.7) 0%, oklch(0.12 0.02 55 / 0.2) 60%, transparent 100%);
+      linear-gradient(180deg, rgba(10, 18, 48, 0.35) 0%, rgba(10, 18, 48, 0.78) 55%, rgba(10, 18, 48, 0.95) 100%),
+      linear-gradient(90deg, rgba(10, 18, 48, 0.75) 0%, rgba(18, 28, 69, 0.35) 55%, transparent 100%);
   }
 
   .accent-word {

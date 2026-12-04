@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { DM_Sans, Syne, Noto_Sans_Ethiopic } from "next/font/google";
+import { Bricolage_Grotesque, Inter, Noto_Sans_Ethiopic } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
@@ -14,15 +14,15 @@ import { StickyBookBar } from "@/components/layout/sticky-book-bar";
 import { Toaster } from "@/components/ui/sonner";
 import "../globals.css";
 
-const display = Syne({
+const display = Bricolage_Grotesque({
   variable: "--font-display",
   subsets: ["latin"],
-  weight: ["500", "600", "700", "800"],
+  weight: ["400", "500", "600", "700", "800"],
   display: "swap",
   fallback: ["system-ui", "sans-serif"],
 });
 
-const body = DM_Sans({
+const body = Inter({
   variable: "--font-body",
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],

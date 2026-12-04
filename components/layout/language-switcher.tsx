@@ -45,8 +45,10 @@ export function LanguageSwitcher({
             aria-selected={l === locale}
             onClick={() => switchTo(l)}
             className={cn(
-              "touch-target flex items-center justify-between rounded-lg px-3 py-2 text-left text-sm transition",
-              l === locale ? "bg-brand/15 text-foreground" : "hover:bg-muted"
+              "touch-target flex items-center justify-between rounded-lg px-3 py-2 text-left text-sm transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
+              l === locale
+                ? "bg-brand/20 text-inherit font-medium"
+                : "text-inherit opacity-80 hover:opacity-100 hover:bg-white/10"
             )}
           >
             <span>{LANGUAGE_LABELS[l]}</span>
@@ -61,7 +63,7 @@ export function LanguageSwitcher({
     <DropdownMenu>
       <DropdownMenuTrigger
         className={cn(
-          "touch-target inline-flex h-9 items-center gap-1.5 rounded-lg px-2.5 text-sm transition hover:bg-muted",
+          "touch-target inline-flex h-9 items-center gap-1.5 rounded-lg px-2.5 text-sm transition hover:bg-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
           className
         )}
         aria-label={t("language")}
