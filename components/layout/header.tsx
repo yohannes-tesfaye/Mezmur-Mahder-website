@@ -7,13 +7,18 @@ import { NAV_ITEMS } from "@/lib/constants";
 import { LanguageSwitcher } from "@/components/layout/language-switcher";
 import { MobileMenu } from "@/components/layout/mobile-menu";
 import { Button } from "@/components/ui/button";
-import { Menu } from "lucide-react";
+import { Menu, ChevronDown } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { motion, useMotionValueEvent, useScroll } from "framer-motion";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 
-const DESKTOP_NAV = NAV_ITEMS.filter((n) =>
-  ["home", "vehicles", "licenses", "pricing", "gallery", "contact"].includes(n.key)
-);
+const PRIMARY_KEYS = ["home", "licenses", "vehicles", "pricing", "quiz"] as const;
+const MORE_KEYS = ["readOnline", "classroom", "gallery", "reviews", "contact"] as const;
 
 export function Header() {
   const t = useTranslations();
@@ -33,9 +38,14 @@ export function Header() {
     }
   });
 
+  const isActive = (href: string) =>
+    href === "/" ? pathname === "/" : pathname.startsWith(href);
+
+  const primaryItems = NAV_ITEMS.filter((n) => PRIMARY_KEYS.includes(n.key as never));
+  const moreItems = NAV_ITEMS.filter((n) => MORE_KEYS.includes(n.key as never));
+
   return (
     <>
-      {/* Mobile header — unchanged look/behavior */}
       <header className="sticky top-0 z-50 border-b border-white/5 bg-ink/80 text-white backdrop-blur-xl lg:hidden">
         <div className="container-site flex h-16 items-center justify-between gap-3 md:h-[4.25rem]">
           <Link href="/" className="group flex items-center gap-2.5">
@@ -72,7 +82,6 @@ export function Header() {
         </div>
       </header>
 
-      {/* Desktop floating pill nav */}
       <motion.header
         className={cn(
           "pointer-events-none fixed inset-x-0 top-0 z-50 hidden justify-center px-4 pt-4 lg:flex",
@@ -99,17 +108,14 @@ export function Header() {
           </Link>
 
           <nav className="flex items-center gap-1" aria-label={t("common.primaryNav")}>
-            {DESKTOP_NAV.map((item) => {
-              const active =
-                item.href === "/"
-                  ? pathname === "/"
-                  : pathname.startsWith(item.href);
+            {primaryItems.map((item) => {
+              const active = isActive(item.href);
               return (
                 <Link
                   key={item.key}
                   href={item.href}
                   className={cn(
-                    "relative rounded-pill px-4 py-2 text-sm transition-colors",
+                    "relative rounded-pill px-3 py-2 text-sm transition-colors",
                     active ? "text-white" : "text-white/70 hover:text-white"
                   )}
                 >
@@ -124,6 +130,19 @@ export function Header() {
                 </Link>
               );
             })}
+            <DropdownMenu>
+              <DropdownMenuTrigger className="inline-flex items-center gap-1 rounded-pill px-3 py-2 text-sm text-white/70 transition hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring">
+                {t("nav.more")}
+                <ChevronDown className="size-4" />
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="end" className="min-w-48">
+                {moreItems.map((item) => (
+                  <DropdownMenuItem key={item.key} nativeButton={false} render={<Link href={item.href} />}>
+                    {t(`nav.${item.key}`)}
+                  </DropdownMenuItem>
+                ))}
+              </DropdownMenuContent>
+            </DropdownMenu>
           </nav>
 
           <div className="flex shrink-0 items-center gap-2">

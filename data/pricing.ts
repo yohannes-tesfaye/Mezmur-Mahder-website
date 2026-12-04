@@ -1,5 +1,4 @@
 import type { LicenseCategoryId } from "@/data/licenses";
-import type { LicenseCategoryId } from "@/lib/../data/licenses";
 
 /**
  * Pricing is display-only. Exact amounts are editable here.

@@ -66,7 +66,8 @@
     "refund": "Imaammata deebii maallaqaa",
     "menu": "Menu",
     "categories": "Ramaddiiwwan",
-    "branches": "Dameewwan"
+    "branches": "Dameewwan",
+    "more": "Dabalata"
   },
   "hero": {
     "eyebrow": "Ogummaa qabaachuuf qophaa'i",
@@ -100,11 +101,26 @@
     "title": "Wanti nu siif dhiyeessinu",
     "subtitle": "Wanti barbaachisu hundi tuqaa tokkoon fagaata.",
     "items": {
-      "anytime": { "title": "Yeroo kamiyyuu, iddoo kamiyyuu", "description": "Meeshaalee koorsii bilbila ykn kompiitara kee irraa argadhu." },
-      "instructors": { "title": "Leenjisoota muuxannoo qaban", "description": "Leenjisoonni muuxannoo waggaa 10+ qaban barnoota tokkoon tokkoon isaa qajeelchu." },
-      "license": { "title": "Hayyama saffisaa", "description": "Deeggarsa teeknooloojii fi leenjisoota muuxannoo qaban waliin hayyama kee saffisaan argatta." },
-      "support": { "title": "Deeggarsa konkolaataa daangaa hin qabne", "description": "Deeggarsa konkolaataa fi barnootaa itti fufiinsa qabu barataa hundaaf." },
-      "video": { "title": "Barnoota viidiyoo", "description": "Kitaabilee moofa'aa irraa dadhabdee? Fuula qabeenyaa irraa barnoota viidiyoo baradhu." }
+      "anytime": {
+        "title": "Yeroo kamiyyuu, iddoo kamiyyuu",
+        "description": "Meeshaalee koorsii bilbila ykn kompiitara kee irraa argadhu."
+      },
+      "instructors": {
+        "title": "Leenjisoota muuxannoo qaban",
+        "description": "Leenjisoonni muuxannoo waggaa 10+ qaban barnoota tokkoon tokkoon isaa qajeelchu."
+      },
+      "license": {
+        "title": "Hayyama saffisaa",
+        "description": "Deeggarsa teeknooloojii fi leenjisoota muuxannoo qaban waliin hayyama kee saffisaan argatta."
+      },
+      "support": {
+        "title": "Deeggarsa konkolaataa daangaa hin qabne",
+        "description": "Deeggarsa konkolaataa fi barnootaa itti fufiinsa qabu barataa hundaaf."
+      },
+      "video": {
+        "title": "Barnoota viidiyoo",
+        "description": "Kitaabilee moofa'aa irraa dadhabdee? Fuula qabeenyaa irraa barnoota viidiyoo baradhu."
+      }
     }
   },
   "vehicleCarousel": {
@@ -156,9 +172,18 @@
     "title": "Gaaffiiwwan deebii argatan",
     "subtitle": "Wanti barattoonni yeroo baay'ee nu gaafatan sadan.",
     "items": {
-      "location": { "question": "Eessatti argamtu?", "answer": "Summit, Gerji fi Ayat." },
-      "different": { "question": "Maaltu si adda baasa?", "answer": "Teeknooloojii ammayyaa fayyadamuun barattoonni keenya hayyama isaanii akka argatan gargaarra." },
-      "support": { "question": "Deeggarsa teeknooloojii hoo?", "answer": "Ogeeyyiin keenya barnootaa fi wantoota biroo hunda 24/7 si gargaaru." }
+      "location": {
+        "question": "Eessatti argamtu?",
+        "answer": "Summit, Gerji fi Ayat."
+      },
+      "different": {
+        "question": "Maaltu si adda baasa?",
+        "answer": "Teeknooloojii ammayyaa fayyadamuun barattoonni keenya hayyama isaanii akka argatan gargaarra."
+      },
+      "support": {
+        "question": "Deeggarsa teeknooloojii hoo?",
+        "answer": "Ogeeyyiin keenya barnootaa fi wantoota biroo hunda 24/7 si gargaaru."
+      }
     }
   },
   "youtube": {
@@ -177,7 +202,13 @@
     "eyebrow": "Konkolaataawwan",
     "title": "Konkolaataawwan barachuuf ijaaraman",
     "subtitle": "Ce'umsaan filadhu, konkolaataa bani, sana booda filadhu.",
-    "filters": { "all": "Hunda", "manual": "Harkaan", "automatic": "Ofumaan", "motorbike": "Mootoora", "other": "Kan biraa" },
+    "filters": {
+      "all": "Hunda",
+      "manual": "Harkaan",
+      "automatic": "Ofumaan",
+      "motorbike": "Mootoora",
+      "other": "Kan biraa"
+    },
     "filterLabel": "Filannoo konkolaataa",
     "engine": "Injina",
     "seats": "Teessuma",
@@ -206,7 +237,12 @@
     "eyebrow": "Gatii",
     "title": "Gatii ifa ta'e",
     "subtitle": "Konkolaataa (harkaan) guyyaa 5f Birr 18,000. Ramaddii biroo: gatii gaafachuuf nu qunnamaa.",
-    "categories": { "car-manual": "Konkolaataa (harkaan)", "car-auto": "Konkolaataa (ofumaan)", "bike": "Mootoora", "scooter": "Iskuutarii" },
+    "categories": {
+      "car-manual": "Konkolaataa (harkaan)",
+      "car-auto": "Konkolaataa (ofumaan)",
+      "bike": "Mootoora",
+      "scooter": "Iskuutarii"
+    },
     "book": "Amma galmaa'i",
     "contact": "Nu qunnamaa",
     "perPackage": "koorsii tokkoof",
@@ -225,7 +261,13 @@
     "eyebrow": "Galarii",
     "title": "Yeroowwan mana barumsaa",
     "subtitle": "Ramaddiidhaan filadhu. Suuraa guutuu ilaaluuf suuraa kamiyyuu tuqi.",
-    "filters": { "all": "Hunda", "students": "Barattoota", "vehicles": "Konkolaataawwan", "classroom": "Kutaalee barnootaa", "exams": "Qormaata" },
+    "filters": {
+      "all": "Hunda",
+      "students": "Barattoota",
+      "vehicles": "Konkolaataawwan",
+      "classroom": "Kutaalee barnootaa",
+      "exams": "Qormaata"
+    },
     "empty": "Ramaddii kana keessatti suuraan hin jiru.",
     "studentsEmpty": "Suuraan barattootaa hin kennamne. Konkolaataawwan, kutaalee barnootaa fi qormaata ilaali."
   },
@@ -319,7 +361,13 @@
     "eyebrow": "Galmee",
     "title": "Koorsii kee filadhu",
     "subtitle": "Koorsii, filannoo konkolaataa, damee fi bilbila keessa darbi. Yeroo bilbilnu sagantaa kee mirkaneessina.",
-    "steps": { "license": "Koorsii", "vehicle": "Konkolaataa", "branch": "Damee", "contact": "Qunnamtii", "confirm": "Mirkaneessi" },
+    "steps": {
+      "license": "Koorsii",
+      "vehicle": "Konkolaataa",
+      "branch": "Damee",
+      "contact": "Qunnamtii",
+      "confirm": "Mirkaneessi"
+    },
     "phoneLabel": "Lakkoofsa bilbilaa",
     "phonePlaceholder": "09XX XXX XXX",
     "courseLabel": "Koorsii",
@@ -397,23 +445,138 @@
   "metadata": {
     "siteTitle": "MM Driving School",
     "siteDescription": "Adaamaa, Itoophiyaa keessatti MM Driving School waliin konkolaachisuu baradhu. Koorsii Konkolaataa (harkaan), Konkolaataa (ofumaan), Mootoora fi Iskuutarii.",
-    "home": { "title": "Waliin konkolaachisuu haa barannu", "description": "Teeknooloojii weebii ammayyaa fayyadamuun gara fuulduraa mana barumsaa konkolaachisuu Itoophiyaa jijjiiruuf karaa banaa." },
-    "about": { "title": "Waa'ee keenya", "description": "Waa'ee MM Driving School Adaamaa, Itoophiyaa baradhu." },
-    "courses": { "title": "Koorsiiwwan", "description": "Koorsii Konkolaataa (harkaan), Konkolaataa (ofumaan), Mootoora fi Iskuutarii." },
-    "vehicles": { "title": "Konkolaataawwan", "description": "Konkolaataawwan leenjii MM Driving School." },
-    "pricing": { "title": "Gatii", "description": "Konkolaataa (harkaan) guyyaa 5f Birr 18,000. Koorsii biroof nu qunnamaa." },
-    "gallery": { "title": "Galarii", "description": "Suuraa konkolaataawwan, kutaalee barnootaa fi qormaataa." },
-    "classroom": { "title": "Kutaa barnootaa", "description": "Barnoota theerii fi qophii qormaataa." },
-    "readOnline": { "title": "Toora irratti dubbisi", "description": "Seera karaa, mallattoo karaa fi theerii." },
-    "quiz": { "title": "Qormaata", "description": "Beekumsa mallattoo karaa fi nageenyaa qormaadhu." },
-    "contact": { "title": "Nu qunnamaa", "description": "MM Driving School Adaamaa, Itoophiyaa. Bilbila 0221100729." },
-    "booking": { "title": "Galmaa'i", "description": "MM Driving School waliin koorsii filadhu." },
-    "students": { "title": "Barattoota", "description": "Seenaa milkaa'ina barattootaa." },
-    "reviews": { "title": "Yaada", "description": "Yaada barattoota MM Driving School." },
-    "blogs": { "title": "Biloogii", "description": "Gorsa konkolaachisuu fi haaromsa." },
-    "privacy": { "title": "Imaammata dhuunfaa", "description": "Imaammata dhuunfaa MM Driving School." },
-    "terms": { "title": "Haala fi ulaagaa", "description": "Haala fi ulaagaa MM Driving School." },
-    "refund": { "title": "Imaammata deebii maallaqaa", "description": "Imaammata deebii maallaqaa MM Driving School." },
-    "notFound": { "title": "Fuula hin argamne", "description": "Fuulli barbaaddu hin jiru." }
+    "home": {
+      "title": "Waliin konkolaachisuu haa barannu",
+      "description": "Teeknooloojii weebii ammayyaa fayyadamuun gara fuulduraa mana barumsaa konkolaachisuu Itoophiyaa jijjiiruuf karaa banaa."
+    },
+    "about": {
+      "title": "Waa'ee keenya",
+      "description": "Waa'ee MM Driving School Adaamaa, Itoophiyaa baradhu."
+    },
+    "courses": {
+      "title": "Koorsiiwwan",
+      "description": "Koorsii Konkolaataa (harkaan), Konkolaataa (ofumaan), Mootoora fi Iskuutarii."
+    },
+    "vehicles": {
+      "title": "Konkolaataawwan",
+      "description": "Konkolaataawwan leenjii MM Driving School."
+    },
+    "pricing": {
+      "title": "Gatii",
+      "description": "Konkolaataa (harkaan) guyyaa 5f Birr 18,000. Koorsii biroof nu qunnamaa."
+    },
+    "gallery": {
+      "title": "Galarii",
+      "description": "Suuraa konkolaataawwan, kutaalee barnootaa fi qormaataa."
+    },
+    "classroom": {
+      "title": "Kutaa barnootaa",
+      "description": "Barnoota theerii fi qophii qormaataa."
+    },
+    "readOnline": {
+      "title": "Toora irratti dubbisi",
+      "description": "Seera karaa, mallattoo karaa fi theerii."
+    },
+    "quiz": {
+      "title": "Qormaata",
+      "description": "Beekumsa mallattoo karaa fi nageenyaa qormaadhu."
+    },
+    "contact": {
+      "title": "Nu qunnamaa",
+      "description": "MM Driving School Adaamaa, Itoophiyaa. Bilbila 0221100729."
+    },
+    "booking": {
+      "title": "Galmaa'i",
+      "description": "MM Driving School waliin koorsii filadhu."
+    },
+    "students": {
+      "title": "Barattoota",
+      "description": "Seenaa milkaa'ina barattootaa."
+    },
+    "reviews": {
+      "title": "Yaada",
+      "description": "Yaada barattoota MM Driving School."
+    },
+    "blogs": {
+      "title": "Biloogii",
+      "description": "Gorsa konkolaachisuu fi haaromsa."
+    },
+    "privacy": {
+      "title": "Imaammata dhuunfaa",
+      "description": "Imaammata dhuunfaa MM Driving School."
+    },
+    "terms": {
+      "title": "Haala fi ulaagaa",
+      "description": "Haala fi ulaagaa MM Driving School."
+    },
+    "refund": {
+      "title": "Imaammata deebii maallaqaa",
+      "description": "Imaammata deebii maallaqaa MM Driving School."
+    },
+    "notFound": {
+      "title": "Fuula hin argamne",
+      "description": "Fuulli barbaaddu hin jiru."
+    }
+  },
+  "everythingOffer": {
+    "eyebrow": "Waan nu dhiyeessinu hunda",
+    "title": "Waan nu dhiyeessinu hunda",
+    "subtitle": "Koorsoota, shaakala, konkolaattotaa fi kana caalaa ilaaladhu.",
+    "learnMore": "Dabalata bari",
+    "badges": {
+      "freePractice": "Shaakala bilisaa",
+      "freePdf": "PDF bilisaa"
+    },
+    "items": {
+      "licenses": {
+        "title": "Hayyama fi koorsoota",
+        "promise": "Gosa, gaafii fi gatii ilaali."
+      },
+      "vehicles": {
+        "title": "Konkolaattota",
+        "promise": "Konkolaattota leenjii ilaali."
+      },
+      "pricing": {
+        "title": "Gatii",
+        "promise": "Koorsoota haaraa fi fooyya'aa gatii ifaa."
+      },
+      "quiz": {
+        "title": "Shaakala fi gaaffilee",
+        "promise": "Gaaffilee mata duree irratti shaakalaa."
+      },
+      "readOnline": {
+        "title": "Online dubbisi",
+        "promise": "Qajeelfama yeroo kamiyyuu dubbisuu dandeessu."
+      },
+      "classroom": {
+        "title": "Kutaa barnootaa",
+        "promise": "Teoriin, sagantaa fi eegamu bari."
+      },
+      "gallery": {
+        "title": "Kuusaa suuraa",
+        "promise": "Suuraa leenjii fi mana barumsaa."
+      },
+      "reviews": {
+        "title": "Yaada",
+        "promise": "Barattoota nu waliin leenjifaman dhagahi."
+      },
+      "contact": {
+        "title": "Nu qunnamaa",
+        "promise": "Bilbila, email ykn Adaamaa dhufaa."
+      }
+    }
+  },
+  "quizTeaser": {
+    "eyebrow": "Shaakala",
+    "title": "Gaaffii shaakala saffisaa ilaali",
+    "subtitle": "Duraan dura beekumsa kee mirkaneeffadhu.",
+    "sampleLabel": "Gaaffii fakkii",
+    "sampleQuestion": "Mallattoon diimaa roga saddeet maal jechuu dha?",
+    "sampleOptA": "Kenni",
+    "sampleOptB": "Seenuu hin hayyamamu",
+    "sampleOptC": "Dhaabi",
+    "sampleOptD": "Itti fufi",
+    "start": "Shaakala jalqabi",
+    "practice": "Gara shaakalatti deemi"
   }
 }

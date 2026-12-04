@@ -66,7 +66,8 @@
     "refund": "ፖሊሲ ምላሽ ገንዘብ",
     "menu": "ሜኑ",
     "categories": "ምድባት",
-    "branches": "ጨናፍር"
+    "branches": "ጨናፍር",
+    "more": "ተወሳኺ"
   },
   "hero": {
     "eyebrow": "ንሞያ ተዳለው",
@@ -100,11 +101,26 @@
     "title": "እንታይ ንህበካ",
     "subtitle": "ዘድልየካ ኩሉ ሓደ ጠውቑ ጥራይ ይርሕቐካ።",
     "items": {
-      "anytime": { "title": "ኣብ ዝኾነ ግዜ፣ ኣብ ዝኾነ ቦታ", "description": "ንቕሓት ኮርስ ካብ ስልክኻ ወይ ኮምፒውተርካ ርኸብ።" },
-      "instructors": { "title": "ተመኩሮ ዘለዎም ኣሰልጣኒታት", "description": "10+ ዓመት ተመኩሮ ዘለዎም ኣሰልጣኒታት ነፍሲ ወከፍ ትምህርቲ ይመርሑ።" },
-      "license": { "title": "ቅልጡፍ ፍቓድ", "description": "ብደገፍ ቴክኖሎጂን ተመኩሮ ዘለዎም ኣሰልጣኒታትን ፍቓድካ ብቕልጡፍ ትረክብ።" },
-      "support": { "title": "ወሰን ዘይብሉ ደገፍ መኪና", "description": "ንነፍሲ ወከፍ ተምሃራይ ቀጻሊ ደገፍ መኪናን ትምህርትን።" },
-      "video": { "title": "ትምህርቲ ቪድዮ", "description": "ኣረገው ዘሰልች መጻሕፍቲ ሰሊቹካ? ኣብ ገጽ ጸጋታት ካብ ትምህርቲ ቪድዮ ተማሃር።" }
+      "anytime": {
+        "title": "ኣብ ዝኾነ ግዜ፣ ኣብ ዝኾነ ቦታ",
+        "description": "ንቕሓት ኮርስ ካብ ስልክኻ ወይ ኮምፒውተርካ ርኸብ።"
+      },
+      "instructors": {
+        "title": "ተመኩሮ ዘለዎም ኣሰልጣኒታት",
+        "description": "10+ ዓመት ተመኩሮ ዘለዎም ኣሰልጣኒታት ነፍሲ ወከፍ ትምህርቲ ይመርሑ።"
+      },
+      "license": {
+        "title": "ቅልጡፍ ፍቓድ",
+        "description": "ብደገፍ ቴክኖሎጂን ተመኩሮ ዘለዎም ኣሰልጣኒታትን ፍቓድካ ብቕልጡፍ ትረክብ።"
+      },
+      "support": {
+        "title": "ወሰን ዘይብሉ ደገፍ መኪና",
+        "description": "ንነፍሲ ወከፍ ተምሃራይ ቀጻሊ ደገፍ መኪናን ትምህርትን።"
+      },
+      "video": {
+        "title": "ትምህርቲ ቪድዮ",
+        "description": "ኣረገው ዘሰልች መጻሕፍቲ ሰሊቹካ? ኣብ ገጽ ጸጋታት ካብ ትምህርቲ ቪድዮ ተማሃር።"
+      }
     }
   },
   "vehicleCarousel": {
@@ -156,9 +172,18 @@
     "title": "ሕቶታትን መልስታትን",
     "subtitle": "ተምሃሮ ብብዝሒ ዝሓቱና ሰለስተ ነገራት።",
     "items": {
-      "location": { "question": "ኣበይ ትርኸቡ?", "answer": "ሱሚት፣ ገርጂን ኣያትን።" },
-      "different": { "question": "እንታይ ይፈልየካ?", "answer": "ዘመናዊ ቴክኖሎጂ ተጠቒምና ተምሃሮና ፍቓዶም ክረኽቡ ንሕግዝ።" },
-      "support": { "question": "ብዛዕባ ደገፍ ቴክኖሎጂኸ?", "answer": "ሞያውያንና ብትምህርትኻን ብኻልኦት ጉዳያትን 24/7 ይሕግዙኻ።" }
+      "location": {
+        "question": "ኣበይ ትርኸቡ?",
+        "answer": "ሱሚት፣ ገርጂን ኣያትን።"
+      },
+      "different": {
+        "question": "እንታይ ይፈልየካ?",
+        "answer": "ዘመናዊ ቴክኖሎጂ ተጠቒምና ተምሃሮና ፍቓዶም ክረኽቡ ንሕግዝ።"
+      },
+      "support": {
+        "question": "ብዛዕባ ደገፍ ቴክኖሎጂኸ?",
+        "answer": "ሞያውያንና ብትምህርትኻን ብኻልኦት ጉዳያትን 24/7 ይሕግዙኻ።"
+      }
     }
   },
   "youtube": {
@@ -177,7 +202,13 @@
     "eyebrow": "መካይን",
     "title": "ንመምሃር ዝተሰርሑ መካይን",
     "subtitle": "ብመላለሲ ምረጽ፣ መኪና ክፈት፣ ደሓር ሓዝ።",
-    "filters": { "all": "ኩሉ", "manual": "ብኢድ", "automatic": "ኣውቶማቲክ", "motorbike": "ሞተር ብስክለት", "other": "ካልእ" },
+    "filters": {
+      "all": "ኩሉ",
+      "manual": "ብኢድ",
+      "automatic": "ኣውቶማቲክ",
+      "motorbike": "ሞተር ብስክለት",
+      "other": "ካልእ"
+    },
     "filterLabel": "መጻረዪ መካይን",
     "engine": "ኢንጂን",
     "seats": "መቐመጢ",
@@ -206,7 +237,12 @@
     "eyebrow": "ዋጋ",
     "title": "ንጹራት ዋጋታት",
     "subtitle": "መኪና (ብኢድ) ን5 መዓልቲ 18,000 ብር እዩ። ካልኦት ምድባት፡ ዋጋ ንምፍላጥ ተራኸቡና።",
-    "categories": { "car-manual": "መኪና (ብኢድ)", "car-auto": "መኪና (ኣውቶማቲክ)", "bike": "ሞተር ብስክለት", "scooter": "ስኩተር" },
+    "categories": {
+      "car-manual": "መኪና (ብኢድ)",
+      "car-auto": "መኪና (ኣውቶማቲክ)",
+      "bike": "ሞተር ብስክለት",
+      "scooter": "ስኩተር"
+    },
     "book": "ሕጂ ተመዝገብ",
     "contact": "ተራኸቡና",
     "perPackage": "ንኮርስ",
@@ -225,7 +261,13 @@
     "eyebrow": "ጋለሪ",
     "title": "ካብ ቤት ትምህርቲ ቅጽበታት",
     "subtitle": "ብምድብ ምረጽ። ምሉእ ምስሊ ንምርካብ ዝኾነ ምስሊ ተንክፍ።",
-    "filters": { "all": "ኩሉ", "students": "ተምሃሮ", "vehicles": "መካይን", "classroom": "ክፍልታት", "exams": "ፈተናታት" },
+    "filters": {
+      "all": "ኩሉ",
+      "students": "ተምሃሮ",
+      "vehicles": "መካይን",
+      "classroom": "ክፍልታት",
+      "exams": "ፈተናታት"
+    },
     "empty": "ኣብዚ ምድብ ጌና ፎቶ የለን።",
     "studentsEmpty": "ፎቶ ተምሃሮ ጌና ኣይተዋህበን። መካይን፣ ክፍልታትን ፈተናታትን ተመልከት።"
   },
@@ -319,7 +361,13 @@
     "eyebrow": "ቦታ ምሓዝ",
     "title": "ኮርስካ ሓዝ",
     "subtitle": "ኮርስ፣ ምርጫ መኪና፣ ጨንፈርን ስልክን ተኸተል። ምስ ደወልና መደብካ ነረጋግጽ።",
-    "steps": { "license": "ኮርስ", "vehicle": "መኪና", "branch": "ጨንፈር", "contact": "ርክብ", "confirm": "ኣረጋግጽ" },
+    "steps": {
+      "license": "ኮርስ",
+      "vehicle": "መኪና",
+      "branch": "ጨንፈር",
+      "contact": "ርክብ",
+      "confirm": "ኣረጋግጽ"
+    },
     "phoneLabel": "ቁጽሪ ስልኪ",
     "phonePlaceholder": "09XX XXX XXX",
     "courseLabel": "ኮርስ",
@@ -397,23 +445,138 @@
   "metadata": {
     "siteTitle": "ኤም ኤም ቤት ትምህርቲ መራሕቲ",
     "siteDescription": "ኣብ ኣዳማ፣ ኢትዮጵያ ምስ ኤም ኤም ቤት ትምህርቲ መራሕቲ ምምራሕ ተማሃር። ኮርሳት መኪና (ብኢድ)፣ መኪና (ኣውቶማቲክ)፣ ሞተር ብስክለትን ስኩተርን።",
-    "home": { "title": "ምስ ኣብና ምምራሕ ንምሃር", "description": "ብዘመናዊ ቴክኖሎጂ ወብ መጻኢ ቤታት ትምህርቲ መራሕቲ ኢትዮጵያ ንምልዋጥ መንገዲ ንኸፍት።" },
-    "about": { "title": "ብዛዕባና", "description": "ብዛዕባ ኤም ኤም ቤት ትምህርቲ መራሕቲ ኣብ ኣዳማ፣ ኢትዮጵያ ፍለጥ።" },
-    "courses": { "title": "ኮርሳት", "description": "ኮርሳት መኪና (ብኢድ)፣ መኪና (ኣውቶማቲክ)፣ ሞተር ብስክለትን ስኩተርን።" },
-    "vehicles": { "title": "መካይን", "description": "መካይን ልምምድ ኤም ኤም ቤት ትምህርቲ መራሕቲ።" },
-    "pricing": { "title": "ዋጋ", "description": "መኪና (ብኢድ) ን5 መዓልቲ 18,000 ብር። ንኻልኦት ኮርሳት ተራኸቡና።" },
-    "gallery": { "title": "ጋለሪ", "description": "ፎቶታት መካይን፣ ክፍልታትን ፈተናታትን።" },
-    "classroom": { "title": "ክፍሊ", "description": "ትምህርቲ ቲዎሪን ዝግጅት ፈተናን።" },
-    "readOnline": { "title": "ኣብ መስመር ኣንብብ", "description": "ሕጊ መንገዲ፣ ምልክታትን ቲዎሪን።" },
-    "quiz": { "title": "ፈተና", "description": "ፍልጠት ምልክት መንገድን ድሕንነትን ፈትን።" },
-    "contact": { "title": "ተራኸቡና", "description": "ኤም ኤም ቤት ትምህርቲ መራሕቲ ኣብ ኣዳማ፣ ኢትዮጵያ። ስልኪ 0221100729።" },
-    "booking": { "title": "ተመዝገብ", "description": "ምስ ኤም ኤም ቤት ትምህርቲ መራሕቲ ኮርስ ሓዝ።" },
-    "students": { "title": "ተምሃሮ", "description": "ዛንታ ዓወት ተምሃሮ።" },
-    "reviews": { "title": "ርእይቶታት", "description": "ርእይቶታት ተምሃሮ።" },
-    "blogs": { "title": "ብሎጋት", "description": "ምኽሪ ምምራሕን ሓድሽ ሓበሬታን።" },
-    "privacy": { "title": "ፖሊሲ ብሕትውና", "description": "ፖሊሲ ብሕትውና ኤም ኤም።" },
-    "terms": { "title": "ውልን ሓላፍነትን", "description": "ውልን ሓላፍነትን ኤም ኤም።" },
-    "refund": { "title": "ፖሊሲ ምላሽ ገንዘብ", "description": "ፖሊሲ ምላሽ ገንዘብ ኤም ኤም።" },
-    "notFound": { "title": "ገጽ ኣይተረኽበን", "description": "እቲ እትደልዮ ገጽ የለን።" }
+    "home": {
+      "title": "ምስ ኣብና ምምራሕ ንምሃር",
+      "description": "ብዘመናዊ ቴክኖሎጂ ወብ መጻኢ ቤታት ትምህርቲ መራሕቲ ኢትዮጵያ ንምልዋጥ መንገዲ ንኸፍት።"
+    },
+    "about": {
+      "title": "ብዛዕባና",
+      "description": "ብዛዕባ ኤም ኤም ቤት ትምህርቲ መራሕቲ ኣብ ኣዳማ፣ ኢትዮጵያ ፍለጥ።"
+    },
+    "courses": {
+      "title": "ኮርሳት",
+      "description": "ኮርሳት መኪና (ብኢድ)፣ መኪና (ኣውቶማቲክ)፣ ሞተር ብስክለትን ስኩተርን።"
+    },
+    "vehicles": {
+      "title": "መካይን",
+      "description": "መካይን ልምምድ ኤም ኤም ቤት ትምህርቲ መራሕቲ።"
+    },
+    "pricing": {
+      "title": "ዋጋ",
+      "description": "መኪና (ብኢድ) ን5 መዓልቲ 18,000 ብር። ንኻልኦት ኮርሳት ተራኸቡና።"
+    },
+    "gallery": {
+      "title": "ጋለሪ",
+      "description": "ፎቶታት መካይን፣ ክፍልታትን ፈተናታትን።"
+    },
+    "classroom": {
+      "title": "ክፍሊ",
+      "description": "ትምህርቲ ቲዎሪን ዝግጅት ፈተናን።"
+    },
+    "readOnline": {
+      "title": "ኣብ መስመር ኣንብብ",
+      "description": "ሕጊ መንገዲ፣ ምልክታትን ቲዎሪን።"
+    },
+    "quiz": {
+      "title": "ፈተና",
+      "description": "ፍልጠት ምልክት መንገድን ድሕንነትን ፈትን።"
+    },
+    "contact": {
+      "title": "ተራኸቡና",
+      "description": "ኤም ኤም ቤት ትምህርቲ መራሕቲ ኣብ ኣዳማ፣ ኢትዮጵያ። ስልኪ 0221100729።"
+    },
+    "booking": {
+      "title": "ተመዝገብ",
+      "description": "ምስ ኤም ኤም ቤት ትምህርቲ መራሕቲ ኮርስ ሓዝ።"
+    },
+    "students": {
+      "title": "ተምሃሮ",
+      "description": "ዛንታ ዓወት ተምሃሮ።"
+    },
+    "reviews": {
+      "title": "ርእይቶታት",
+      "description": "ርእይቶታት ተምሃሮ።"
+    },
+    "blogs": {
+      "title": "ብሎጋት",
+      "description": "ምኽሪ ምምራሕን ሓድሽ ሓበሬታን።"
+    },
+    "privacy": {
+      "title": "ፖሊሲ ብሕትውና",
+      "description": "ፖሊሲ ብሕትውና ኤም ኤም።"
+    },
+    "terms": {
+      "title": "ውልን ሓላፍነትን",
+      "description": "ውልን ሓላፍነትን ኤም ኤም።"
+    },
+    "refund": {
+      "title": "ፖሊሲ ምላሽ ገንዘብ",
+      "description": "ፖሊሲ ምላሽ ገንዘብ ኤም ኤም።"
+    },
+    "notFound": {
+      "title": "ገጽ ኣይተረኽበን",
+      "description": "እቲ እትደልዮ ገጽ የለን።"
+    }
+  },
+  "everythingOffer": {
+    "eyebrow": "ኩሉ ኣገልግሎትና",
+    "title": "ኩሉ ኣገልግሎትና",
+    "subtitle": "ኮርሳት፣ ልምምድ፣ ተሽከርካሪታትን ካልእን ርአ።",
+    "learnMore": "ዝያዳ ፍለጥ",
+    "badges": {
+      "freePractice": "ናጻ ልምምድ",
+      "freePdf": "ናጻ PDF"
+    },
+    "items": {
+      "licenses": {
+        "title": "ፍቓዳትን ኮርሳትን",
+        "promise": "ምድባት፣ መስፈርትታትን ዋጋታትን ርአ።"
+      },
+      "vehicles": {
+        "title": "ተሽከርካሪታት",
+        "promise": "ናይ ልምምድ ተሽከርካሪታት ርአ።"
+      },
+      "pricing": {
+        "title": "ዋጋ",
+        "promise": "ንሓድሽ ኮርሳትን ምምሕያሽን ግሉጽ ዋጋ።"
+      },
+      "quiz": {
+        "title": "ልምምድን ሕቶታትን",
+        "promise": "ብርእሲ ልምምድ ፈትን።"
+      },
+      "readOnline": {
+        "title": "ብመስመር ኣንብብ",
+        "promise": "ኣብ ዝኾነ ግዜ ዝነበር መምርሒታት።"
+      },
+      "classroom": {
+        "title": "ክፍሊ",
+        "promise": "ቲዎሪ፣ መርሓ ግብሪን ዝጽበን ርድእ።"
+      },
+      "gallery": {
+        "title": "ጋለሪ",
+        "promise": "ካብ ልምምድን ቤት ትምህርትን ፎቶታት።"
+      },
+      "reviews": {
+        "title": "ግምገማታት",
+        "promise": "ምስና ዝለምዱ ተምሃሮ ስማዕ።"
+      },
+      "contact": {
+        "title": "ርኸቡና",
+        "promise": "ብተሌፎን፣ ኢመይል ወይ ኣዳማ ተጎብን።"
+      }
+    }
+  },
+  "quizTeaser": {
+    "eyebrow": "ልምምድ",
+    "title": "ቅልጡፍ ልምምድ ፈትን",
+    "subtitle": "ቅድሚ ምመዝገብካ ፍልጠትካ ፈትን።",
+    "sampleLabel": "ናሙና ሕቶ",
+    "sampleQuestion": "ቀይ ሽሞንተ ጎኒ ምን ማለት እዩ?",
+    "sampleOptA": "ሃብ",
+    "sampleOptB": "ኣይእተውን",
+    "sampleOptC": "ቁም",
+    "sampleOptD": "ቀጽል",
+    "start": "ልምምድ ጀምር",
+    "practice": "ናብ ልምምድ ኪድ"
   }
 }

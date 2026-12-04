@@ -65,7 +65,8 @@
     "refund": "Refund Policy",
     "menu": "Menu",
     "categories": "Categories",
-    "branches": "Branches"
+    "branches": "Branches",
+    "more": "More"
   },
   "hero": {
     "eyebrow": "Be ready to get pro",
@@ -515,5 +516,66 @@
       "title": "Page not found",
       "description": "The page you are looking for does not exist."
     }
+  },
+  "everythingOffer": {
+    "eyebrow": "Everything we offer",
+    "title": "Everything we offer",
+    "subtitle": "Pick a page to explore courses, practice, vehicles, and more.",
+    "learnMore": "Learn more",
+    "badges": {
+      "freePractice": "Free practice",
+      "freePdf": "Free PDF"
+    },
+    "items": {
+      "licenses": {
+        "title": "Licenses & courses",
+        "promise": "See categories, requirements, and pricing ranges."
+      },
+      "vehicles": {
+        "title": "Vehicles",
+        "promise": "Browse training vehicles and pick what fits you."
+      },
+      "pricing": {
+        "title": "Pricing",
+        "promise": "Clear ranges for new courses and upgrades."
+      },
+      "quiz": {
+        "title": "Practice & quizzes",
+        "promise": "Test yourself with practice questions by topic."
+      },
+      "readOnline": {
+        "title": "Read online",
+        "promise": "Study guides and materials you can read anytime."
+      },
+      "classroom": {
+        "title": "Classroom",
+        "promise": "Learn theory, schedules, and what to expect."
+      },
+      "gallery": {
+        "title": "Gallery",
+        "promise": "Photos from training, vehicles, and school life."
+      },
+      "reviews": {
+        "title": "Reviews",
+        "promise": "Hear from learners who trained with us."
+      },
+      "contact": {
+        "title": "Contact",
+        "promise": "Reach us by phone, email, or visit in Adama."
+      }
+    }
+  },
+  "quizTeaser": {
+    "eyebrow": "Practice",
+    "title": "Try a quick practice quiz",
+    "subtitle": "Check your knowledge with short questions before you book or study.",
+    "sampleLabel": "Sample question",
+    "sampleQuestion": "What does a red octagon sign mean?",
+    "sampleOptA": "Yield",
+    "sampleOptB": "No entry",
+    "sampleOptC": "Stop",
+    "sampleOptD": "Go",
+    "start": "Start practice quiz",
+    "practice": "Go to practice"
   }
 }
