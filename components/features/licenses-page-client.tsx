@@ -11,7 +11,6 @@ import { Button } from "@/components/ui/button";
 
 export function LicensesPageClient() {
   const t = useTranslations("licensesPage");
-  const tp = useTranslations("pricingPage");
   const tc = useTranslations("common");
   const locale = useLocale();
   const { t: tr } = useDataLocale();
@@ -29,7 +28,7 @@ export function LicensesPageClient() {
         />
 
         <div className="mb-8 rounded-2xl border border-border/70 bg-card p-4 md:p-6">
-          <h2 className="font-display text-lg">{t("rulesTitle", { default: "General rules (summary)" })}</h2>
+          <h2 className="font-display text-lg">{t("rulesTitle")}</h2>
           <ul className="mt-3 list-disc space-y-2 pl-5 text-sm text-muted-foreground">
             {rules.map((r) => (
               <li key={r}>{r}</li>
@@ -51,7 +50,7 @@ export function LicensesPageClient() {
                 </p>
                 {cat.upgradeTargets.length > 0 ? (
                   <p className="mt-2 text-xs text-muted-foreground">
-                    {t("upgradesTo", { default: "Can upgrade to" })}:{" "}
+                    {t("upgradesTo")}:{" "}
                     {cat.upgradeTargets
                       .map((id) => tr(licenseCategories.find((c) => c.id === id)?.name ?? { en: id, am: id, om: id, ti: id }))
                       .join(", ")}

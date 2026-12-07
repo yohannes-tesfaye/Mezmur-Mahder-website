@@ -1,6 +1,6 @@
 {
   "common": {
-    "schoolName": "MM Driving School",
+    "schoolName": "{school}",
     "tagline": "Learn to drive with us",
     "phone": "0221100729",
     "email": "mmplc2757@gmail.com",
@@ -72,11 +72,11 @@
     "eyebrow": "Be ready to get pro",
     "title": "Learn to Drive with Us",
     "titleAccent": "with Us",
-    "subtitle": "Paving the way to revolutionize the future of Ethiopian driving schools through state-of-the-art web technology.",
+    "subtitle": "Practical driving lessons, friendly instructors, and real road practice in Ethiopia.",
     "checkCourses": "Check Courses",
     "learnMore": "Learn More",
     "scroll": "Scroll",
-    "imageAlt": "Driving instructor guiding a learner in a training car"
+    "imageAlt": "Student driver with a training car at a driving school in Ethiopia"
   },
   "marquee": {
     "carManual": "Car (Manual)",
@@ -148,7 +148,7 @@
   "galleryTeaser": {
     "eyebrow": "Gallery",
     "title": "A glimpse of school life",
-    "subtitle": "Vehicles, classrooms, exams, and life at MM Driving School."
+    "subtitle": "Vehicles, classrooms, exams, and life at {school}."
   },
   "reviewsCarousel": {
     "eyebrow": "Reviews",
@@ -189,13 +189,18 @@
     "eyebrow": "Watch",
     "title": "Check out our YouTube channel",
     "subtitle": "See the school, the cars, and the lessons in action.",
-    "videoTitle": "MM Driving School on YouTube",
-    "watch": "Watch on YouTube"
+    "videoTitle": "{school} on YouTube",
+    "watch": "Watch on YouTube",
+    "playVideo": "Play video"
   },
   "certified": {
     "title": "Certified by",
     "todo": "TODO: add the three real certification logos.",
-    "logoAlt": "Certification logo placeholder {index}"
+    "logoAlt": "Certification logo placeholder {index}",
+    "badge1": "Road Safety",
+    "badge2": "Licensed Training",
+    "badge3": "Quality Service",
+    "badge4": "Certified Instructors"
   },
   "vehiclesPage": {
     "eyebrow": "Fleet",
@@ -228,6 +233,8 @@
     "duration": "Duration",
     "price": "Price",
     "years": "{age}+",
+    "rulesTitle": "General rules (summary)",
+    "upgradesTo": "Can upgrade to",
     "book": "Book Now",
     "detailsTodo": "Requirements were not supplied yet. Contact us for the document checklist.",
     "contactForDetails": "Contact us for details."
@@ -246,6 +253,12 @@
     "contact": "Contact Us",
     "perPackage": "per course",
     "priceTodo": "Contact us for the current price and schedule.",
+    "newLicensesTitle": "New license courses",
+    "upgradeTitle": "Upgrade your license",
+    "upgradeSubtitle": "Pick the license you already hold to see upgrade options (5,000–10,000 ETB).",
+    "upgradeFromLabel": "I already have",
+    "noUpgrades": "No upgrades listed for this category yet.",
+    "upgradeTo": "Upgrade to",
     "filterLabel": "Pricing categories"
   },
   "studentsPage": {
@@ -307,7 +320,9 @@
     "loadingReader": "Loading reader…",
     "loadingPdf": "Loading PDF…",
     "previousPage": "Previous page",
-    "nextPage": "Next page"
+    "nextPage": "Next page",
+    "sampleNote": "Sample content — shared demo PDF until a dedicated file is added.",
+    "pagesCount": "{count} pages"
   },
   "quizPage": {
     "eyebrow": "Quiz",
@@ -335,7 +350,7 @@
   "contactPage": {
     "eyebrow": "Contact",
     "title": "Let’s talk about your license",
-    "subtitle": "Send a short message or find us on the map.",
+    "subtitle": "Have a question or ready to start? Call us, visit our office, or send a message and we will get back to you soon.",
     "formTitle": "Send a message",
     "name": "Name",
     "phone": "Phone",
@@ -386,7 +401,7 @@
     }
   },
   "footer": {
-    "description": "MM Driving School helps learners in Adama and beyond earn their license with confidence.",
+    "description": "{school} helps learners in Adama and beyond earn their license with confidence.",
     "quickLinks": "Quick links",
     "courses": "Courses",
     "contact": "Contact",
@@ -424,8 +439,8 @@
   },
   "aboutPage": {
     "eyebrow": "About us",
-    "title": "MM Driving School",
-    "body": "Paving the way to revolutionize the future of Ethiopian driving schools through state-of-the-art web technology.",
+    "title": "{school}",
+    "body": "We help new drivers learn safe, confident driving with practical lessons and clear guidance. From your first class to your license, we are with you on every step.",
     "empty": "The full about story is not in the source brief yet. Add it in data or messages when supplied."
   },
   "blogsPage": {
@@ -442,79 +457,87 @@
     "updated": "Last updated: {date}"
   },
   "metadata": {
-    "siteTitle": "MM Driving School",
-    "siteDescription": "Learn to drive with MM Driving School in Adama, Ethiopia. Car (Manual), Car (Auto), Bike and Scooter courses.",
+    "siteTitle": "{school}",
+    "siteDescription": "Professional driving lessons, license preparation, practice quizzes and modern vehicles. Book your lesson online.",
     "home": {
-      "title": "Learn to Drive with Us",
-      "description": "Paving the way to revolutionize the future of Ethiopian driving schools through state-of-the-art web technology."
+      "title": "{school} | Learn to Drive in Ethiopia",
+      "description": "Professional driving lessons, license preparation, practice quizzes and modern vehicles. Book your lesson online."
     },
     "about": {
       "title": "About Us",
-      "description": "Learn about MM Driving School in Adama, Ethiopia."
+      "description": "Learn about {school}, our instructors, and how we help students become confident drivers."
     },
     "courses": {
       "title": "Courses",
-      "description": "Car (Manual), Car (Auto), Bike and Scooter courses at MM Driving School."
+      "description": "Explore driving courses for car, bike, and scooter with clear steps and friendly instructors."
     },
     "vehicles": {
       "title": "Vehicles",
-      "description": "Training vehicles used by MM Driving School."
+      "description": "See the training vehicles we use for practical driving lessons and road practice."
     },
     "pricing": {
       "title": "Pricing",
-      "description": "Car (Manual) is Birr 18,000 for 5 days. Contact us for other course prices."
+      "description": "Clear driving course prices and upgrade options with no surprises."
     },
     "gallery": {
       "title": "Gallery",
-      "description": "Photos of vehicles, classrooms and exams at MM Driving School."
+      "description": "Photos of our training cars, classrooms, instructors, and students in action."
     },
     "classroom": {
       "title": "Classroom",
-      "description": "Theory lessons and exam preparation at MM Driving School."
+      "description": "See our classroom lessons, theory training, and exam preparation support."
     },
     "readOnline": {
       "title": "Read Online",
-      "description": "Highway code, road signs and theory materials."
+      "description": "Read driving guides, road signs, and exam preparation materials online."
     },
     "quiz": {
       "title": "Quiz",
-      "description": "Test your road-sign and safe-driving knowledge."
+      "description": "Practice driving theory questions and test your road knowledge before the exam."
     },
     "contact": {
       "title": "Contact Us",
-      "description": "Contact MM Driving School in Adama, Ethiopia. Phone 0221100729."
+      "description": "Call, message, or visit {school} to ask a question or book your driving lessons."
     },
     "booking": {
-      "title": "Enroll Now",
-      "description": "Book a course with MM Driving School."
+      "title": "Book a Lesson",
+      "description": "Book your driving lesson online and start learning with {school}."
     },
     "students": {
       "title": "Students",
-      "description": "Student success stories at MM Driving School."
+      "description": "Meet learners and graduates who built driving confidence with {school}."
     },
     "reviews": {
       "title": "Reviews",
-      "description": "Reviews from MM Driving School students."
+      "description": "Read what students say about learning to drive with {school}."
     },
     "blogs": {
-      "title": "Blogs",
-      "description": "Driving tips and school updates."
+      "title": "Blog",
+      "description": "Driving tips, school updates, and helpful guides from {school}."
     },
     "privacy": {
       "title": "Privacy Policy",
-      "description": "Privacy policy for MM Driving School."
+      "description": "Read how {school} handles your personal information."
     },
     "terms": {
       "title": "Terms & Conditions",
-      "description": "Terms and conditions for MM Driving School."
+      "description": "Read the terms and conditions for using {school} services."
     },
     "refund": {
       "title": "Refund Policy",
-      "description": "Refund policy for MM Driving School."
+      "description": "Read the refund policy for {school} courses and services."
     },
     "notFound": {
       "title": "Page not found",
       "description": "The page you are looking for does not exist."
+    },
+    "licenses": {
+      "title": "License Courses",
+      "description": "See the driving license courses we offer and what each one includes."
+    },
+    "practice": {
+      "title": "Practice",
+      "description": "Practice road signs and driving knowledge with quick questions."
     }
   },
   "everythingOffer": {

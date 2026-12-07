@@ -14,7 +14,7 @@ export default async function VehiclesPage({ params }: { params: Promise<{ local
   setRequestLocale(locale);
 
   return (
-    <Suspense fallback={<div className="container-site section-pad">Loading…</div>}>
+    <Suspense fallback={<div className="container-site section-pad"><div className="h-64 animate-pulse rounded-3xl bg-muted" aria-hidden="true" /></div>}>
       <VehiclesPageClient />
     </Suspense>
   );

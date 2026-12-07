@@ -9,7 +9,7 @@ import { Button } from "@/components/ui/button";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { ChevronDown } from "lucide-react";
 
-const HERO_IMG = "/images/gallery/gallery-9.jpg";
+const HERO_IMG = "/images/hero.jpg";
 
 export function Hero() {
   const t = useTranslations("hero");
@@ -44,7 +44,8 @@ export function Hero() {
           className="object-cover object-[65%_center]"
         />
       </motion.div>
-      <div className="hero-gradient absolute inset-0 grain" />
+      <div className="absolute inset-0 bg-gradient-to-r from-ink/80 via-ink/45 to-ink/10 md:from-ink/75 md:via-ink/35 md:to-transparent" />
+      <div className="absolute inset-0 bg-gradient-to-t from-ink/60 via-transparent to-ink/10" />
 
       <motion.div
         className="relative z-10 flex min-h-[85svh] flex-col justify-end pb-20 pt-24 md:justify-center md:pb-16"
@@ -52,7 +53,7 @@ export function Hero() {
       >
         <div className="container-site max-w-3xl">
           <motion.p
-            className="mb-3 text-fluid-caption tracking-[0.18em] text-brand uppercase"
+            className="mb-3 text-fluid-caption font-semibold tracking-[0.18em] text-brand uppercase drop-shadow-sm"
             initial={reduced ? false : { opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.45 }}
@@ -80,7 +81,7 @@ export function Hero() {
             ) : null}
           </h1>
           <motion.p
-            className="mt-4 max-w-xl text-base text-white/75 md:text-lg"
+            className="mt-4 max-w-xl text-base text-white/90 drop-shadow-sm md:text-lg"
             initial={reduced ? false : { opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.35, duration: 0.45 }}

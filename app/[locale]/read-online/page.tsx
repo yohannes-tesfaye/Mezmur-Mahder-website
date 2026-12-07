@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useTranslations } from "next-intl";
-import { libraryItems } from "@/data/library";
+import { readOnlineItems } from "@/data/read-online";
 import { useDataLocale } from "@/lib/use-data-locale";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { ImageFrame } from "@/components/ui/image-frame";
@@ -15,7 +15,7 @@ export default function ReadOnlinePage() {
   const t = useTranslations("libraryPage");
   const tc = useTranslations("common");
   const { t: tr } = useDataLocale();
-  const [active, setActive] = useState<(typeof libraryItems)[number] | null>(null);
+  const [active, setActive] = useState<(typeof readOnlineItems)[number] | null>(null);
 
   return (
     <main className="section-pad">
@@ -33,10 +33,13 @@ export default function ReadOnlinePage() {
               title={tr(active.title)}
               onClose={() => setActive(null)}
             />
+            {active.samplePdf ? (
+              <p className="mt-2 text-xs text-muted-foreground">{t("sampleNote")}</p>
+            ) : null}
           </div>
         ) : null}
         <RevealGroup className="section-gap grid sm:grid-cols-2 lg:grid-cols-3">
-          {libraryItems.map((item) => (
+          {readOnlineItems.map((item) => (
             <Reveal
               key={item.id}
               variants={fadeUp}
@@ -53,6 +56,12 @@ export default function ReadOnlinePage() {
                 <p className="mt-1.5 line-clamp-3 text-sm text-muted-foreground">
                   {tr(item.description)}
                 </p>
+                <p className="mt-2 text-xs text-muted-foreground">
+                  {t("pagesCount", { count: item.pages })}
+                </p>
+                {item.samplePdf ? (
+                  <p className="mt-1 text-xs text-brand/80">{t("sampleNote")}</p>
+                ) : null}
                 <div className="mt-4 flex flex-wrap gap-2">
                   <Button
                     className="h-10 bg-brand text-brand-foreground hover:bg-brand/90"

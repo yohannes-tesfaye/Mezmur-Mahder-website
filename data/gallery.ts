@@ -10,134 +10,119 @@ export type GalleryItem = {
 };
 
 /**
- * TODO-REVIEW: am / om / ti alt text is machine-written and needs a native pass.
- * TODO: several files are default/source placeholders — replace with real
- * school photography. Student photos were not supplied, so that filter has an
- * empty state on purpose.
- *
- * Source: https://mm.tewostechsolutions.com/assets/frontend/img/gallery/
- * Downloaded into public/images/gallery (not hotlinked).
+ * Demo gallery using real school photos. TODO: replace with confirmed,
+ * consented school photography before launch. Alt text in am/om/ti needs a
+ * native review.
  */
 export const galleryItems: GalleryItem[] = [
   {
-    id: "g1",
-    src: "/images/gallery/gallery-1.jpg",
-    category: "vehicles",
-    alt: {
-      en: "Driver safety lesson inside a car",
-      am: "በመኪና ውስጥ የአሽከርካሪ ደህንነት ትምህርት",
-      om: "Barnoota nageenya qondaalaa konkolaataa keessatti",
-      ti: "ትምህርቲ ድሕንነት መራሒ ኣብ ውሽጢ መኪና",
-    },
-  },
-  {
-    id: "g2",
-    src: "/images/gallery/gallery-2.jpg",
-    category: "vehicles",
-    alt: {
-      en: "Training car on the road",
-      am: "በመንገድ ላይ የስልጠና መኪና",
-      om: "Konkolaataa leenjii daandii irratti",
-      ti: "መኪና ልምምድ ኣብ መንገዲ",
-    },
-  },
-  {
-    id: "g3",
-    src: "/images/gallery/gallery-3.jpg",
-    category: "vehicles",
-    alt: {
-      en: "Pedal control training illustration",
-      am: "የፔዳል ቁጥጥር ስልጠና ምስል",
-      om: "Fakkii leenjii to'annoo pedalii",
-      ti: "ምስሊ ልምምድ ቁጽጽር ፔዳል",
-    },
-  },
-  {
-    id: "g10",
-    src: "/images/gallery/gallery-10.jpg",
-    category: "vehicles",
-    alt: {
-      en: "White Toyota Corolla training car",
-      am: "ነጭ ቶዮታ ኮሮላ የስልጠና መኪና",
-      om: "Konkolaataa leenjii Toyota Corolla adii",
-      ti: "ጻዕዳ ቶዮታ ኮሮላ መኪና ልምምድ",
-    },
-  },
-  {
-    id: "g11",
-    src: "/images/gallery/gallery-11.jpg",
-    category: "vehicles",
-    alt: {
-      en: "Sport motorbike used for rider training",
-      am: "ለአሽከርካሪ ስልጠና የሚያገለግል ሞተር ብስክሌት",
-      om: "Mootoora leenjii qondaalaa",
-      ti: "ሞተር ብስክለት ንልምምድ ተወላዲ",
-    },
-  },
-  {
-    id: "g12",
-    src: "/images/gallery/gallery-12.jpg",
-    category: "vehicles",
-    alt: {
-      en: "Learner van on a training route",
-      am: "በስልጠና መንገድ ላይ ያለ የተማሪ ቫን",
-      om: "Konkolaataa barataa daandii leenjii irratti",
-      ti: "ቫን ተምሃራይ ኣብ መንገዲ ልምምድ",
-    },
-  },
-  {
-    id: "g4",
-    src: "/images/gallery/gallery-4.jpg",
-    category: "exams",
-    alt: {
-      en: "Road-sign study sheet for exam preparation",
-      am: "ለፈተና ዝግጅት የመንገድ ምልክት ማጠቃለያ",
-      om: "Waraqaa mallattoo karaa qophii qormaataaf",
-      ti: "ቅጥዒ ምልክት መንገዲ ንዝግጅት ፈተና",
-    },
-  },
-  {
-    id: "g5",
-    src: "/images/gallery/gallery-5.jpg",
-    category: "exams",
-    alt: {
-      en: "Seatbelt and safety exam illustration",
-      am: "የደህንነት ቀበቶ እና የፈተና ምስል",
-      om: "Fakkii qormaata nageenyaa fi qabatoo",
-      ti: "ምስሊ ፈተና ድሕንነትን ቀበቶን",
-    },
-  },
-  {
-    id: "g6",
-    src: "/images/gallery/gallery-6.jpg",
-    category: "exams",
-    alt: {
-      en: "Wheel balancing equipment used in vehicle checks",
-      am: "በተሽከርካሪ ምርመራ የሚያገለግል የጎማ ማስተካከያ መሳሪያ",
-      om: "Meeshaa walqixxeessaa gommaa",
-      ti: "መሳሪያ ምዕራፍ ጎማ",
-    },
-  },
-  {
-    id: "g8",
-    src: "/images/gallery/gallery-8.jpg",
+    id: "g-classroom-1",
+    src: "/images/teaching-2.jpg",
     category: "classroom",
     alt: {
-      en: "Classroom with desks ready for a theory lesson",
-      am: "ለቲዎሪ ትምህርት የተዘጋጀ የመማሪያ ክፍል",
-      om: "Kutaa barnootaa theerii",
-      ti: "ክፍሊ ትምህርቲ ቲዎሪ",
+      en: "Instructor teaching driving theory in a classroom",
+      am: "አስተማሪ በክፍል ውስጥ የመንዳት ቲዎሪ ሲያስተምር",
+      om: "Leenjisaan kutaa keessatti tiyoorii konkolaachisummaa barsiisaa",
+      ti: "ኣሰልጣኒ ኣብ ክፍሊ ቲዎሪ ምዝዋር ይምህር",
     },
   },
   {
-    id: "g9",
-    src: "/images/gallery/gallery-9.jpg",
+    id: "g-student-1",
+    src: "/images/girl-smiling.jpg",
+    category: "students",
+    alt: {
+      en: "Happy student driver after a successful driving lesson",
+      am: "ከተሳካ የመንዳት ትምህርት በኋላ ደስተኛ ተማሪ አሽከርካሪ",
+      om: "Barattuu konkolaachisummaa barnoota milkaa'aa booda gammachuu",
+      ti: "ሓጎስተኛ ተመሃራይ ድሕሪ ዕዉት ትምህርቲ ምዝዋር",
+    },
+  },
+  {
+    id: "g-vehicle-1",
+    src: "/images/vehicle/many-cars.jpg",
+    category: "vehicles",
+    alt: {
+      en: "Training cars lined up at the driving school",
+      am: "በመንዳት ትምህርት ቤት የተሰለፉ የስልጠና መኪኖች",
+      om: "Konkolaataawwan leenjii mana barumsaa konkolaachisummaa keessatti tarreeffaman",
+      ti: "መካይን ልምምድ ኣብ ቤት ትምህርቲ ምዝዋር ዝተሰርዑ",
+    },
+  },
+  {
+    id: "g-student-2",
+    src: "/images/girl-driving.jpg",
+    category: "students",
+    alt: {
+      en: "Student practicing driving in a training car",
+      am: "ተማሪ በስልጠና መኪና ውስጥ መንዳት ስትለማመድ",
+      om: "Barattuun konkolaataa leenjii keessatti konkolaachisummaa shaakaltu",
+      ti: "ተመሃራይ ኣብ መኪና ልምምድ ምዝዋር እናለማመደት",
+    },
+  },
+  {
+    id: "g-vehicle-2",
+    src: "/images/ketkt-car.jpg",
+    category: "vehicles",
+    alt: {
+      en: "Driving school training car ready for a lesson",
+      am: "ለትምህርት ዝግጁ የሆነ የመንዳት ትምህርት ቤት ስልጠና መኪና",
+      om: "Konkolaataa leenjii mana barumsaa barnootaaf qophaa'e",
+      ti: "መኪና ልምምድ ቤት ትምህርቲ ምዝዋር ንትምህርቲ ድሉው",
+    },
+  },
+  {
+    id: "g-classroom-2",
+    src: "/images/teacher-3.jpg",
     category: "classroom",
     alt: {
-      en: "Instructor guiding a learner during a driving lesson",
-      am: "አሰልጣኝ በስልጠና ጊዜ ተማሪውን ሲመራ",
-      om: "Leenjisaa barataa yeroo leenjii qajeelcha",
-      ti: "ኣሰልጣኒ ተምሃራይ ኣብ እዋን ልምምድ ይመርሕ",
+      en: "Driving instructor explaining road safety rules",
+      am: "የመንዳት አስተማሪ የመንገድ ደህንነት ህጎችን ሲያብራራ",
+      om: "Leenjisaan seerota nageenya karaa ibsaa",
+      ti: "ኣሰልጣኒ ምዝዋር ሕግታት ድሕንነት መንገዲ ይገልጽ",
+    },
+  },
+  {
+    id: "g-exam-1",
+    src: "/images/driving-1.jpg",
+    category: "exams",
+    alt: {
+      en: "Practical driving exam practice on the road",
+      am: "በመንገድ ላይ የተግባር የመንዳት ፈተና ልምምድ",
+      om: "Shaakala qormaata konkolaachisummaa daandii irratti",
+      ti: "ልምምድ ተግባራዊ ፈተና ምዝዋር ኣብ መንገዲ",
+    },
+  },
+  {
+    id: "g-vehicle-3",
+    src: "/images/vehicle/car-5.jpg",
+    category: "vehicles",
+    alt: {
+      en: "Compact training car used for city driving lessons",
+      am: "ለከተማ መንዳት ትምህርት የሚያገለግል አነስተኛ የስልጠና መኪና",
+      om: "Konkolaataa leenjii xiqqaa barnoota magaalaa",
+      ti: "ንእሽቶ መኪና ልምምድ ንትምህርቲ ምዝዋር ከተማ",
+    },
+  },
+  {
+    id: "g-exam-2",
+    src: "/images/driving-licence-demo.png",
+    category: "exams",
+    alt: {
+      en: "Sample Ethiopian driving license document",
+      am: "የኢትዮጵያ የመንጃ ፈቃድ ሰነድ ናሙና",
+      om: "Fakkeenya sanadaa hayyama konkolaachisummaa Itoophiyaa",
+      ti: "ናሙና ሰነድ ፍቓድ ምዝዋር ኢትዮጵያ",
+    },
+  },
+  {
+    id: "g-instructor-1",
+    src: "/images/instructor-car-2.jpg",
+    category: "classroom",
+    alt: {
+      en: "Driving instructor standing by a training car",
+      am: "የመንዳት አስተማሪ ከስልጠና መኪና አጠገብ ቆሞ",
+      om: "Leenjisaan konkolaachisummaa konkolaataa leenjii bira dhaabatee",
+      ti: "ኣሰልጣኒ ምዝዋር ኣብ ጎኒ መኪና ልምምድ ደው ኢሉ",
     },
   },
 ];

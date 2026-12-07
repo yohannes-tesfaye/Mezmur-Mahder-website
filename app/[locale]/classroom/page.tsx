@@ -21,7 +21,6 @@ export default function ClassroomPage() {
           src={HERO_IMG}
           alt={t("title")}
           className="absolute inset-0"
-          priority
           zoomOnHover={false}
           sizes="100vw"
         />

@@ -43,5 +43,5 @@ export const INTRO_STORAGE_KEY = "mmdriving-intro-seen";
 export const SCHOOL_COORDS = {
   lat: 8.54,
   lng: 39.27,
-  label: "MM Driving School — Adama",
+  label: "Driving School — Adama",
 } as const;

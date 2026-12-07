@@ -1,13 +1,16 @@
 "use client";
 
+import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { siteConfig } from "@/lib/site-config";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Button } from "@/components/ui/button";
-import { ExternalLink } from "lucide-react";
+import { ExternalLink, Play } from "lucide-react";
 
 export function YouTubeBlock() {
   const t = useTranslations("youtube");
+  const [playing, setPlaying] = useState(false);
+  const embedSrc = `${siteConfig.youtubeEmbed}${siteConfig.youtubeEmbed.includes("?") ? "&" : "?"}autoplay=1`;
 
   return (
     <section className="bg-ink py-[var(--section-pad)] text-white">
@@ -30,16 +33,32 @@ export function YouTubeBlock() {
             {t("watch")}
           </Button>
         </div>
-        <div className="aspect-video w-full overflow-hidden rounded-2xl border border-white/10 bg-black">
-          <iframe
-            className="h-full w-full"
-            src={siteConfig.youtubeEmbed}
-            title={t("videoTitle")}
-            loading="lazy"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerPolicy="strict-origin-when-cross-origin"
-            allowFullScreen
-          />
+        <div className="relative aspect-video w-full overflow-hidden rounded-2xl border border-white/10 bg-black">
+          {playing ? (
+            <iframe
+              className="h-full w-full"
+              src={embedSrc}
+              title={t("videoTitle")}
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          ) : (
+            <button
+              type="button"
+              onClick={() => setPlaying(true)}
+              className="group absolute inset-0 flex h-full w-full items-center justify-center bg-gradient-to-br from-ink via-[#1a2235] to-brand/20 text-left"
+              aria-label={t("playVideo")}
+            >
+              <div className="absolute inset-0 opacity-30 [background-image:radial-gradient(circle_at_1px_1px,rgba(255,255,255,0.18)_1px,transparent_0)] [background-size:24px_24px]" />
+              <div className="relative flex flex-col items-center gap-4">
+                <span className="flex size-16 items-center justify-center rounded-full bg-brand text-brand-foreground shadow-lg transition-transform duration-300 group-hover:scale-105 md:size-20">
+                  <Play className="ml-1 size-7 fill-current md:size-8" />
+                </span>
+                <span className="text-sm font-medium tracking-wide text-white/85">{t("playVideo")}</span>
+              </div>
+            </button>
+          )}
         </div>
       </div>
     </section>

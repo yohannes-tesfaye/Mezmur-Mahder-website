@@ -2,7 +2,7 @@
 // Values below come from the Round 2 source brief. Do not invent missing data.
 
 export const siteConfig = {
-  name: "MM Driving School",
+  name: "Driving School",
   tagline: "Learn to drive with us",
   phone: "0221100729",
   email: "mmplc2757@gmail.com",

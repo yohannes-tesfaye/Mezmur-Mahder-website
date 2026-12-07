@@ -29,7 +29,7 @@ export function PricingPageClient() {
           className="mb-6 max-w-2xl"
         />
 
-        <h2 className="font-display text-fluid-h3 mb-4">{t("newLicensesTitle", { default: "New license courses" })}</h2>
+        <h2 className="font-display text-fluid-h3 mb-4">{t("newLicensesTitle")}</h2>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {licenseCategories.map((cat) => {
             const price = getNewLicensePrice(cat.id);
@@ -60,10 +60,10 @@ export function PricingPageClient() {
         </div>
 
         <section className="mt-12">
-          <h2 className="font-display text-fluid-h3 mb-2">{t("upgradeTitle", { default: "Upgrade your license" })}</h2>
-          <p className="mb-4 text-sm text-muted-foreground">{t("upgradeSubtitle", { default: "Pick the license you already hold to see upgrade options (5,000–10,000 ETB)." })}</p>
+          <h2 className="font-display text-fluid-h3 mb-2">{t("upgradeTitle")}</h2>
+          <p className="mb-4 text-sm text-muted-foreground">{t("upgradeSubtitle")}</p>
           <label className="mb-4 block text-sm font-medium">
-            {t("upgradeFromLabel", { default: "I already have" })}
+            {t("upgradeFromLabel")}
             <select
               className="mt-1 block w-full max-w-xs rounded-lg border border-input bg-background px-3 py-2 text-sm"
               value={upgradeFrom}
@@ -75,7 +75,7 @@ export function PricingPageClient() {
             </select>
           </label>
           {upgrades.length === 0 ? (
-            <p className="text-sm text-muted-foreground">{t("noUpgrades", { default: "No upgrades listed for this category yet." })}</p>
+            <p className="text-sm text-muted-foreground">{t("noUpgrades")}</p>
           ) : (
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {upgrades.map((u) => {
@@ -83,7 +83,7 @@ export function PricingPageClient() {
                 if (!toCat) return null;
                 return (
                   <article key={u.id} className="rounded-2xl border border-border/70 bg-card p-5">
-                    <p className="text-xs tracking-[0.14em] text-brand uppercase">{t("upgradeTo", { default: "Upgrade to" })}</p>
+                    <p className="text-xs tracking-[0.14em] text-brand uppercase">{t("upgradeTo")}</p>
                     <h3 className="mt-1 font-display text-xl">{tr(toCat.name)}</h3>
                     <p className="mt-2 font-display text-lg font-semibold">
                       {formatPrice(u.minBirr, locale)} – {formatPrice(u.maxBirr, locale)}

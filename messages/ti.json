@@ -1,7 +1,7 @@
 {
   "_review": "TODO-REVIEW: This Tigrinya file was machine-written and needs a native speaker review before launch.",
   "common": {
-    "schoolName": "ኤም ኤም ቤት ትምህርቲ መራሕቲ",
+    "schoolName": "{school}",
     "tagline": "ምስ ኣብና ምምራሕ ንምሃር",
     "phone": "0221100729",
     "email": "mmplc2757@gmail.com",
@@ -73,11 +73,11 @@
     "eyebrow": "ንሞያ ተዳለው",
     "title": "ምስ ኣብና ምምራሕ ንምሃር",
     "titleAccent": "ምስ ኣብና",
-    "subtitle": "ብዘመናዊ ቴክኖሎጂ ወብ መጻኢ ቤታት ትምህርቲ መራሕቲ ኢትዮጵያ ንምልዋጥ መንገዲ ንኸፍት።",
+    "subtitle": "ተግባራዊ ትምህርቲ ምዝዋር፣ ፈተውቲ ኣሰልጣንቲ፣ ከምኡ'ውን ናይ ሓቂ ልምምድ መንገዲ ኣብ ኢትዮጵያ።",
     "checkCourses": "ኮርሳት ተመልከት",
     "learnMore": "ተወሳኺ ፍለጥ",
     "scroll": "ናብ ታሕቲ",
-    "imageAlt": "ኣሰልጣኒ ኣብ መኪና ልምምድ ተምሃራይ ይመርሕ"
+    "imageAlt": "ተመሃራይ መራሒ ምስ መኪና ልምምድ ኣብ ቤት ትምህርቲ ምዝዋር ኢትዮጵያ"
   },
   "marquee": {
     "carManual": "መኪና (ብኢድ)",
@@ -191,12 +191,17 @@
     "title": "ቻናል YouTube ናትና ተመልከት",
     "subtitle": "ቤት ትምህርቲ፣ መካይንን ትምህርትታትን ብተግባር ተመልከት።",
     "videoTitle": "ኤም ኤም ቤት ትምህርቲ መራሕቲ ኣብ YouTube",
-    "watch": "ኣብ YouTube ተመልከት"
+    "watch": "ኣብ YouTube ተመልከት",
+    "playVideo": "ቪድዮ ኣጻውት"
   },
   "certified": {
     "title": "ዝተረጋገጸ ብ",
     "todo": "TODO: ሰለስተ ናይ ሓቂ ኣርማታት የእማኝ ወረቀት ወስኽ።",
-    "logoAlt": "ቦታ ኣርማ የእማኝ ወረቀት {index}"
+    "logoAlt": "ቦታ ኣርማ የእማኝ ወረቀት {index}",
+    "badge1": "ድሕንነት መንገዲ",
+    "badge2": "ፍቓድ ዘለዎ ስልጠና",
+    "badge3": "ጽሬት ዘለዎ ኣገልግሎት",
+    "badge4": "ዝተረጋገጹ ኣሰልጣንቲ"
   },
   "vehiclesPage": {
     "eyebrow": "መካይን",
@@ -229,6 +234,8 @@
     "duration": "ግዜ",
     "price": "ዋጋ",
     "years": "{age}+",
+    "rulesTitle": "ሓፈሻዊ ሕግታት (ጽማቕ)",
+    "upgradesTo": "ናብዚ ክተራምር ትኽእል",
     "book": "ሕጂ ተመዝገብ",
     "detailsTodo": "መስፈርትታት ጌና ኣይተዋህቡን። ንዝርዝር ሰነድ ተራኸቡና።",
     "contactForDetails": "በጃኹም ርኸቡና።"
@@ -247,6 +254,12 @@
     "contact": "ተራኸቡና",
     "perPackage": "ንኮርስ",
     "priceTodo": "ንዘመናዊ ዋጋን መርሃ ግብርን በጃኹም ርኸቡና።",
+    "newLicensesTitle": "ኮርሳት ሓድሽ ፍቓድ",
+    "upgradeTitle": "ፍቓድካ ኣሻሽል",
+    "upgradeSubtitle": "ኣማራጺታት ምዕባይ ንምርኣይ ሕጂ ዘለካ ፍቓድ ምረጽ (5,000–10,000 ብር)።",
+    "upgradeFromLabel": "ሕጂ ዘለኒ",
+    "noUpgrades": "ንዚ ምድብ ኣማራጺ ምዕባይ ኣይተመዝገበን።",
+    "upgradeTo": "ናብ ኣሻሽል",
     "filterLabel": "ምድባት ዋጋ"
   },
   "studentsPage": {
@@ -308,7 +321,9 @@
     "loadingReader": "ኣንባቢ ይጽዕን ኣሎ…",
     "loadingPdf": "PDF ይጽዕን ኣሎ…",
     "previousPage": "ዝሓለፈ ገጽ",
-    "nextPage": "ቀጻሊ ገጽ"
+    "nextPage": "ቀጻሊ ገጽ",
+    "sampleNote": "ናሙና ትሕዝቶ — ክሳብ ፍሉይ ፋይል ዝውሰኽ ዝተካፈለ ናይ መርኣዪ PDF።",
+    "pagesCount": "{count} ገጻት"
   },
   "quizPage": {
     "eyebrow": "ፈተና",
@@ -336,7 +351,7 @@
   "contactPage": {
     "eyebrow": "ተራኸቡና",
     "title": "ብዛዕባ ፍቓድካ ንዘተ",
-    "subtitle": "ሓጺር መልእኽቲ ስደድ ወይ ኣብ ካርታ ርኸበና።",
+    "subtitle": "ሕቶ ኣለካ ወይ ንምጅማር ድሉው ዲኻ? ደውለልና፣ ቤት ጽሕፈትና በጽሓና ወይ መልእኽቲ ስደድ፣ ቀልጢፍና ክንምልሰልካ ኢና።",
     "formTitle": "መልእኽቲ ስደድ",
     "name": "ስም",
     "phone": "ስልኪ",
@@ -426,7 +441,7 @@
   "aboutPage": {
     "eyebrow": "ብዛዕባና",
     "title": "ኤም ኤም ቤት ትምህርቲ መራሕቲ",
-    "body": "ብዘመናዊ ቴክኖሎጂ ወብ መጻኢ ቤታት ትምህርቲ መራሕቲ ኢትዮጵያ ንምልዋጥ መንገዲ ንኸፍት።",
+    "body": "ሓደሽቲ ሹፌራት ውሑስን ብርግጽን ምዝዋር ንኽመሃሩ ብተግባራዊ ትምህርትን ንጹር መምርሒን ንሕግዞም። ካብ መጀመርታ ክፍልኻ ክሳብ ፍቓድካ ኣብ ነፍሲ ወከፍ ስጉምቲ ምሳኻ ኢና።",
     "empty": "ምሉእ ዛንታ ብዛዕባና ኣብ መነሻ ሓበሬታ የለን። ምስ ተዋህበ ኣብ data ወይ messages ወስኽ።"
   },
   "blogsPage": {
@@ -444,78 +459,86 @@
   },
   "metadata": {
     "siteTitle": "ኤም ኤም ቤት ትምህርቲ መራሕቲ",
-    "siteDescription": "ኣብ ኣዳማ፣ ኢትዮጵያ ምስ ኤም ኤም ቤት ትምህርቲ መራሕቲ ምምራሕ ተማሃር። ኮርሳት መኪና (ብኢድ)፣ መኪና (ኣውቶማቲክ)፣ ሞተር ብስክለትን ስኩተርን።",
+    "siteDescription": "ሞያዊ ትምህርቲ ምዝዋር፣ ዝግጅት ፍቓድ፣ ልምምድ ሕቶታትን ዘመናዊ ተሽከርካሪታትን። ትምህርትኻ ብኦንላይን ሓዝ።",
     "home": {
-      "title": "ምስ ኣብና ምምራሕ ንምሃር",
-      "description": "ብዘመናዊ ቴክኖሎጂ ወብ መጻኢ ቤታት ትምህርቲ መራሕቲ ኢትዮጵያ ንምልዋጥ መንገዲ ንኸፍት።"
+      "title": "{school} | ኣብ ኢትዮጵያ ምዝዋር ተማሃር",
+      "description": "ሞያዊ ትምህርቲ ምዝዋር፣ ዝግጅት ፍቓድ፣ ልምምድ ሕቶታትን ዘመናዊ ተሽከርካሪታትን። ትምህርትኻ ብኦንላይን ሓዝ።"
     },
     "about": {
       "title": "ብዛዕባና",
-      "description": "ብዛዕባ ኤም ኤም ቤት ትምህርቲ መራሕቲ ኣብ ኣዳማ፣ ኢትዮጵያ ፍለጥ።"
+      "description": "ብዛዕባ {school}፣ ኣሰልጣንታትናን ተምሃሮ ብርግጽ መራሕቲ ንኽኾኑ ከመይ ከም ንሕግዞም ተማሃር።"
     },
     "courses": {
       "title": "ኮርሳት",
-      "description": "ኮርሳት መኪና (ብኢድ)፣ መኪና (ኣውቶማቲክ)፣ ሞተር ብስክለትን ስኩተርን።"
+      "description": "ንመኪና፣ ሞቶርን ስኩተርን ብንጹር ስጉምትታት ዝቐረቡ ኮርሳት ምዝዋር ርአ።"
     },
     "vehicles": {
-      "title": "መካይን",
-      "description": "መካይን ልምምድ ኤም ኤም ቤት ትምህርቲ መራሕቲ።"
+      "title": "ተሽከርካሪታት",
+      "description": "ንተግባራዊ ትምህርቲ ምዝዋርን ልምምድ መንገድን እንጥቀመሎም መካይን ልምምድ ርአ።"
     },
     "pricing": {
       "title": "ዋጋ",
-      "description": "መኪና (ብኢድ) ን5 መዓልቲ 18,000 ብር። ንኻልኦት ኮርሳት ተራኸቡና።"
+      "description": "ንጹር ዋጋ ኮርስ ምዝዋርን ኣማራጺታት ምዕባይን ብዘይ ዝተሓበአ ክፍሊት።"
     },
     "gallery": {
       "title": "ጋለሪ",
-      "description": "ፎቶታት መካይን፣ ክፍልታትን ፈተናታትን።"
+      "description": "ፎቶታት መካይን ልምምድና፣ ክፍልታት ትምህርቲ፣ ኣሰልጣንትን ተምሃሮናን ኣብ ተግባር ርአ።"
     },
     "classroom": {
-      "title": "ክፍሊ",
-      "description": "ትምህርቲ ቲዎሪን ዝግጅት ፈተናን።"
+      "title": "ክፍሊ ትምህርቲ",
+      "description": "ትምህርቲ ክፍሊ፣ ልምምድ ቲዎሪን ደገፍ ዝግጅት ፈተናን ርአ።"
     },
     "readOnline": {
-      "title": "ኣብ መስመር ኣንብብ",
-      "description": "ሕጊ መንገዲ፣ ምልክታትን ቲዎሪን።"
+      "title": "ብኦንላይን ኣንብብ",
+      "description": "መምርሒታት ምዝዋር፣ ምልክታት መንገድን ንዝግጅት ፈተና ዝሕግዙ ትሕዝቶታትን ብኦንላይን ኣንብብ።"
     },
     "quiz": {
       "title": "ፈተና",
-      "description": "ፍልጠት ምልክት መንገድን ድሕንነትን ፈትን።"
+      "description": "ቅድሚ ፈተና ሕቶታት ቲዎሪ ምዝዋር ተለማመድን ፍልጠትካ ፈትንን።"
     },
     "contact": {
-      "title": "ተራኸቡና",
-      "description": "ኤም ኤም ቤት ትምህርቲ መራሕቲ ኣብ ኣዳማ፣ ኢትዮጵያ። ስልኪ 0221100729።"
+      "title": "ርኸቡና",
+      "description": "ሕቶ ንምሕታት ወይ ትምህርቲ ምዝዋር ንምሓዝ ደውሉ፣ መልእኽቲ ስደዱ ወይ {school} በጽሑ።"
     },
     "booking": {
-      "title": "ተመዝገብ",
-      "description": "ምስ ኤም ኤም ቤት ትምህርቲ መራሕቲ ኮርስ ሓዝ።"
+      "title": "ትምህርቲ ሓዝ",
+      "description": "ትምህርቲ ምዝዋርካ ብኦንላይን ሓዝን ምስ {school} ምምሃር ጀምርን።"
     },
     "students": {
       "title": "ተምሃሮ",
-      "description": "ዛንታ ዓወት ተምሃሮ።"
+      "description": "ምስ {school} ብርግጽ ምዝዋር ዝሃነጹ ተምሃሮን ተመራቂታትን ተዋዳደር።"
     },
     "reviews": {
-      "title": "ርእይቶታት",
-      "description": "ርእይቶታት ተምሃሮ።"
+      "title": "ግምገማታት",
+      "description": "ተምሃሮ ብዛዕባ ምስ {school} ምምሃር እንታይ ከም ዝብሉ ኣንብብ።"
     },
     "blogs": {
-      "title": "ብሎጋት",
-      "description": "ምኽሪ ምምራሕን ሓድሽ ሓበሬታን።"
+      "title": "ብሎግ",
+      "description": "ምኽርታት ምዝዋር፣ ሓበሬታ ቤት ትምህርቲን ጠቓሚ መምርሒታትን ካብ {school}።"
     },
     "privacy": {
-      "title": "ፖሊሲ ብሕትውና",
-      "description": "ፖሊሲ ብሕትውና ኤም ኤም።"
+      "title": "ፖሊሲ ውልቃዊ ሓበሬታ",
+      "description": "{school} ውልቃዊ ሓበሬታኻ ከመይ ከም ዝሕዞ ኣንብብ።"
     },
     "terms": {
-      "title": "ውልን ሓላፍነትን",
-      "description": "ውልን ሓላፍነትን ኤም ኤም።"
+      "title": "ውዕላትን ኩነታትን",
+      "description": "ንኣገልግሎታት {school} ዝምልከቱ ውዕላትን ኩነታትን ኣንብብ።"
     },
     "refund": {
-      "title": "ፖሊሲ ምላሽ ገንዘብ",
-      "description": "ፖሊሲ ምላሽ ገንዘብ ኤም ኤም።"
+      "title": "ፖሊሲ ምምላስ ገንዘብ",
+      "description": "ንኮርሳትን ኣገልግሎታትን {school} ዝምልከት ፖሊሲ ምምላስ ገንዘብ ኣንብብ።"
     },
     "notFound": {
       "title": "ገጽ ኣይተረኽበን",
-      "description": "እቲ እትደልዮ ገጽ የለን።"
+      "description": "እቲ ትደሊ ዘለኻ ገጽ የለን።"
+    },
+    "licenses": {
+      "title": "ኮርሳት ፍቓድ",
+      "description": "እንህቦም ኮርሳት ፍቓድ ምዝዋርን ነፍሲ ወከፍ እንታይ ከም ዝሓዘን ርአ።"
+    },
+    "practice": {
+      "title": "ልምምድ",
+      "description": "ምልክታት መንገድን ፍልጠት ምዝዋርን ብቅልጡፍ ሕቶታት ተለማመድ።"
     }
   },
   "everythingOffer": {

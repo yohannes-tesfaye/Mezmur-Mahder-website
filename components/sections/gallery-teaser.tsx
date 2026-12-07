@@ -37,25 +37,21 @@ export function GalleryTeaser() {
             {tc("viewAll")}
           </Button>
         </div>
-        <RevealGroup className="grid grid-cols-2 gap-3 md:grid-cols-4 md:grid-rows-2">
+        <RevealGroup className="grid grid-cols-2 gap-3 md:grid-cols-4">
           {items.map((item, i) => (
             <Reveal
               key={item.id}
               variants={fadeUp}
               className={cn(
                 "overflow-hidden rounded-2xl",
-                i === 0 && "md:col-span-2 md:row-span-2",
-                i === 3 && "md:col-span-2"
+                (i === 0 || i === 5) && "md:col-span-2"
               )}
             >
               <ImageFrame
                 src={item.src}
                 alt={tr(item.alt)}
-                className={cn(
-                  "h-full min-h-[140px]",
-                  i === 0 ? "aspect-square md:aspect-auto md:h-full" : "aspect-[4/3]"
-                )}
-                sizes="(max-width:768px) 50vw, 25vw"
+                className="aspect-[4/3] h-full min-h-[160px] w-full"
+                sizes="(max-width:768px) 50vw, (max-width:1024px) 33vw, 25vw"
               />
             </Reveal>
           ))}

@@ -5,6 +5,8 @@ import { getMessages, getTranslations, setRequestLocale } from "next-intl/server
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { ETHIOPIC_LOCALES } from "@/lib/constants";
+import { siteConfig } from "@/lib/site-config";
+import { siteUrl } from "@/lib/metadata";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { SmoothScroll } from "@/components/layout/smooth-scroll";
@@ -47,19 +49,31 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "metadata" });
-
+  const languages = Object.fromEntries(routing.locales.map((l) => [l, `/${l}`]));
   return {
+    metadataBase: new URL(siteUrl),
     title: {
-      default: t("siteTitle"),
-      template: `%s · ${t("siteTitle")}`,
+      default: t("home.title"),
+      template: `%s | ${siteConfig.name}`,
     },
-    description: t("siteDescription"),
-    applicationName: t("siteTitle"),
+    description: t("home.description"),
+    applicationName: siteConfig.name,
+    alternates: {
+      canonical: `/${locale}`,
+      languages: { ...languages, "x-default": "/en" },
+    },
     openGraph: {
-      title: t("siteTitle"),
-      description: t("siteDescription"),
-      siteName: t("siteTitle"),
+      title: t("home.title"),
+      description: t("home.description"),
+      siteName: siteConfig.name,
       type: "website",
+      images: [{ url: "/images/hero.jpg", width: 1200, height: 630, alt: t("home.title") }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: t("home.title"),
+      description: t("home.description"),
+      images: ["/images/hero.jpg"],
     },
   };
 }

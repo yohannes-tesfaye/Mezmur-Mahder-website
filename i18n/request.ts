@@ -1,10 +1,22 @@
 import { getRequestConfig } from "next-intl/server";
 import { routing } from "./routing";
 import en from "../messages/en.json";
+import { siteConfig } from "../lib/site-config";
 
 const isDev = process.env.NODE_ENV !== "production";
 
 type Messages = { [key: string]: string | Messages };
+
+function injectSchool(value: unknown): unknown {
+  if (typeof value === "string") return value.replaceAll("{school}", siteConfig.name);
+  if (Array.isArray(value)) return value.map(injectSchool);
+  if (value && typeof value === "object") {
+    const out: Messages = {};
+    for (const [k, v] of Object.entries(value as Messages)) out[k] = injectSchool(v) as Messages[string];
+    return out;
+  }
+  return value;
+}
 
 function deepMerge(base: Messages, override: Messages, path = ""): Messages {
   const result: Messages = { ...base };
@@ -53,9 +65,11 @@ export default getRequestConfig(async ({ requestLocale }) => {
     warnMissing(en as Messages, localMessages as Messages, locale);
   }
 
+  const merged = locale === "en" ? (en as Messages) : deepMerge(en as Messages, localMessages as Messages);
+
   return {
     locale,
-    messages: locale === "en" ? en : deepMerge(en as Messages, localMessages as Messages),
+    messages: injectSchool(merged) as Messages,
     getMessageFallback({ namespace, key }) {
       return [namespace, key].filter(Boolean).join(".");
     },

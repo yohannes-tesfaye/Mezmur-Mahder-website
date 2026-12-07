@@ -1,6 +1,14 @@
 "use client";
 
 import { useTranslations } from "next-intl";
+import { Award, BadgeCheck, ShieldCheck, GraduationCap } from "lucide-react";
+
+const BADGES = [
+  { key: "badge1", Icon: ShieldCheck },
+  { key: "badge2", Icon: BadgeCheck },
+  { key: "badge3", Icon: Award },
+  { key: "badge4", Icon: GraduationCap },
+] as const;
 
 export function CertifiedBy() {
   const t = useTranslations("certified");
@@ -12,14 +20,16 @@ export function CertifiedBy() {
           <p className="text-xs font-medium tracking-[0.18em] text-muted-foreground uppercase">
             {t("title")}
           </p>
-          <div className="flex flex-wrap items-center justify-center gap-2">
-            {[1, 2, 3].map((index) => (
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            {BADGES.map(({ key, Icon }) => (
               <div
-                key={index}
-                role="img"
-                aria-label={t("logoAlt", { index })}
-                className="flex h-10 w-28 items-center justify-center rounded-lg border border-dashed border-border/80 bg-muted/40"
-              />
+                key={key}
+                className="flex h-11 items-center gap-2 rounded-xl border border-border/70 bg-card px-3 text-muted-foreground"
+                aria-label={t(key)}
+              >
+                <Icon className="size-4 text-brand" aria-hidden="true" />
+                <span className="text-xs font-medium tracking-wide">{t(key)}</span>
+              </div>
             ))}
           </div>
         </div>

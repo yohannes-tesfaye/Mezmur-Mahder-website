@@ -18,8 +18,8 @@ export type Vehicle = {
 
 /**
  * TODO-REVIEW: am / om / ti copy is machine-written and needs a native pass.
- * TODO: source brief did not include a real fleet list. These are the existing
- * demo vehicles, re-pointed at downloaded MM Driving School photos.
+ * Demo fleet: real site photos mapped per vehicle category. Replace with the
+ * school's confirmed fleet photos when supplied.
  */
 export const vehicles: Vehicle[] = [
   {
@@ -41,12 +41,12 @@ export const vehicles: Vehicle[] = [
       om: "Filannoo guyyaa qormaataa",
       ti: "ምርጫ መዓልቲ ፈተና",
     },
-    images: ["/images/gallery/gallery-10.jpg"],
+    images: ["/images/vehicle/car-4.jpg"],
     imageAlt: {
-      en: "White Toyota Corolla training car",
-      am: "ነጭ ቶዮታ ኮሮላ የስልጠና መኪና",
-      om: "Konkolaataa leenjii Toyota Corolla adii",
-      ti: "ጻዕዳ ቶዮታ ኮሮላ መኪና ልምምድ",
+      en: "Silver Toyota training car used for manual driving lessons",
+      am: "ለማንዋል የመንዳት ትምህርት የሚያገለግል ብርሃን ቀለም የቶዮታ ስልጠና መኪና",
+      om: "Konkolaataa leenjii Toyota halluu meetii barnoota konkolaachisummaa harkaaniif",
+      ti: "ብሩር ሕብሪ ቶዮታ መኪና ልምምድ ንትምህርቲ ምዝዋር ብኢድ",
     },
     tags: {
       en: ["city", "exam", "beginner"],
@@ -74,12 +74,12 @@ export const vehicles: Vehicle[] = [
       om: "Ofumaan salphaa",
       ti: "ቀሊል ኣውቶማቲክ",
     },
-    images: ["/images/gallery/gallery-2.jpg"],
+    images: ["/images/vehicle/car_EV1.jpg"],
     imageAlt: {
-      en: "Car during a driving lesson",
-      am: "በስልጠና ጊዜ መኪና",
-      om: "Konkolaataa yeroo leenjii",
-      ti: "መኪና ኣብ እዋን ልምምድ",
+      en: "Compact automatic training car parked for a driving lesson",
+      am: "ለመንዳት ትምህርት የተቆመ አነስተኛ አውቶማቲክ የስልጠና መኪና",
+      om: "Konkolaataa leenjii ofumaan xiqqaa barnoota konkolaachisuuf dhaabate",
+      ti: "ንትምህርቲ ምዝዋር ዝተደውበ ንእሽቶ ኣውቶማቲክ መኪና ልምምድ",
     },
     tags: {
       en: ["automatic", "comfort"],
@@ -107,12 +107,12 @@ export const vehicles: Vehicle[] = [
       om: "Amantaa kilaachii",
       ti: "ትብዓት ክላች",
     },
-    images: ["/images/gallery/gallery-12.jpg"],
+    images: ["/images/vehicle/car-2.jpg"],
     imageAlt: {
-      en: "Learner vehicle on a training route",
-      am: "በስልጠና መንገድ ላይ ያለ የተማሪ መኪና",
-      om: "Konkolaataa barataa daandii leenjii irratti",
-      ti: "መኪና ተምሃራይ ኣብ መንገዲ ልምምድ",
+      en: "Blue Suzuki training car used for clutch and city driving practice",
+      am: "ለክላች እና ለከተማ መንዳት ልምምድ የሚያገለግል ሰማያዊ ሱዙኪ ስልጠና መኪና",
+      om: "Konkolaataa leenjii Suzuki cuquliisa shaakala kilaachii fi magaalaa",
+      ti: "ሰማያዊ ሱዙኪ መኪና ልምምድ ንክላችን ምዝዋር ከተማን",
     },
     tags: {
       en: ["manual", "agile"],
@@ -142,10 +142,10 @@ export const vehicles: Vehicle[] = [
     },
     images: ["/images/gallery/gallery-11.jpg"],
     imageAlt: {
-      en: "Sport motorbike used for rider training",
+      en: "Training motorbike used for rider lessons",
       am: "ለአሽከርካሪ ስልጠና የሚያገለግል ሞተር ብስክሌት",
-      om: "Mootoora leenjii qondaalaa",
-      ti: "ሞተር ብስክለት ንልምምድ ተወላዲ",
+      om: "Mootoora leenjii barattoota mootooraaf",
+      ti: "ሞተር ብስክለት ልምምድ ንትምህርቲ መንደቕቲ",
     },
     tags: {
       en: ["bike", "urban"],
@@ -173,12 +173,12 @@ export const vehicles: Vehicle[] = [
       om: "Iskuutarii magaalaaf qophaa'e",
       ti: "ስኩተር ንከተማ ዝተዳለወ",
     },
-    images: ["/images/gallery/gallery-11.jpg"],
+    images: ["/images/vehicle/car-3.jpg"],
     imageAlt: {
-      en: "Scooter training placeholder photo",
-      am: "የስኩተር ስልጠና ጊዜያዊ ፎቶ",
-      om: "Suuraa yeroof jiraatu leenjii iskuutarii",
-      ti: "ግዜያዊ ፎቶ ልምምድ ስኩተር",
+      en: "Training vehicle used for scooter-course practice sessions",
+      am: "ለስኩተር ኮርስ ልምምድ የሚያገለግል የስልጠና ተሽከርካሪ",
+      om: "Konkolaataa leenjii shaakala koorsii iskuutarii",
+      ti: "መኪና ልምምድ ንክፍለ-ግዜ ልምምድ ኮርስ ስኩተር",
     },
     tags: {
       en: ["scooter", "commute"],
@@ -206,12 +206,12 @@ export const vehicles: Vehicle[] = [
       om: "Leenjii konkolaataa guddaa",
       ti: "ልምምድ ዓቢ መኪና",
     },
-    images: ["/images/gallery/gallery-12.jpg"],
+    images: ["/images/vehicle/gallery-12.jpg"],
     imageAlt: {
-      en: "Learner van on a training route",
-      am: "በስልጠና መንገድ ላይ ያለ የተማሪ ቫን",
-      om: "Konkolaataa barataa daandii leenjii irratti",
-      ti: "ቫን ተምሃራይ ኣብ መንገዲ ልምምድ",
+      en: "Training van used for larger-vehicle driving practice",
+      am: "ለትልቅ ተሽከርካሪ የመንዳት ልምምድ የሚያገለግል የስልጠና ቫን",
+      om: "Konkolaataa gargaaraa guddaa leenjii konkolaachisummaa",
+      ti: "ቫን ልምምድ ንልምምድ ምዝዋር ዓበይቲ ተሽከርካሪታት",
     },
     tags: {
       en: ["van", "extra practice"],
